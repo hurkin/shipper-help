@@ -80,6 +80,22 @@ Read [How Shipper Works](how-shipper-works.md) for how these records connect.
   admin lists) show **Active**, **Inactive** or **All**.
 - Every list can show **Created**, **Created By**, **Modified** and **Modified By**:
   turn them on from a column header's menu (**Manage columns**).
+- Each grid remembers the columns you show and hide. Turn a column on or off from a
+  column header's menu (**Manage columns** or **Hide column**) and that grid opens
+  the same way every time, on every record and in every browser tab, until you
+  change it again. Each grid keeps its own choice: hiding a column on the Bookings
+  list doesn't hide it on a booking's tabs or on another list.
+  - The choice is saved in this browser on this computer, not with your account.
+    It lasts after you log off, close the browser or restart the computer, and ends
+    only when you clear the browser's data for the site. A private window forgets
+    it when it closes. Another browser or computer has its own choices.
+  - It isn't kept per database or per user. Sign in to another database, or as
+    someone else, in the same browser on the same computer, and its grids open with
+    the columns chosen here. A column that grid doesn't have is ignored.
+  - Only the columns you changed are remembered. A column you never touched
+    follows Shipper, so a column added or shown in a later version appears the way
+    that version shows it. To go back to a grid's usual columns, show and hide them
+    until they match.
 - A record's tabs end with **Documentation**, **Notes**, **Related** and
   **Attachments**, where it has them.
 - **Recent**, at the foot of the menu, lists the last 15 records you opened, newest
