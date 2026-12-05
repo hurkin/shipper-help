@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .h { font-size: 22px; font-weight: 600; fill: #2c3e50; }
+    .t { font-size: 14px; fill: #2c3e50; }
+    .m { font-size: 12px; fill: #7a8591; }
+    .call { fill: #42b983; }
+    .calltxt { font-size: 14px; font-weight: 700; fill: #fff; }
+  </style>
+  <rect width="800" height="440" rx="8" fill="#eef1f4"/>
+  <!-- card -->
+  <rect x="200" y="30" width="400" height="380" rx="4" fill="#fff" stroke="#d0d5da"/>
+  <text class="m" x="230" y="66">you@yourcompany.com</text>
+  <text class="h" x="230" y="104">Review permissions</text>
+
+  <rect x="230" y="124" width="40" height="40" rx="4" fill="#e6eaee"/>
+  <text x="250" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#5a6570">H</text>
+  <text class="t" x="284" y="140" font-weight="600">Hurkin</text>
+  <text class="m" x="284" y="158">hurkin.com</text>
+
+  <text class="t" x="230" y="200">This organization would like to:</text>
+  <g class="t">
+    <text x="246" y="228">✓  Sign you in</text>
+    <text x="246" y="254">✓  Read your name, email address and photo</text>
+  </g>
+  <text class="m" x="230" y="294">You should only accept if you trust Hurkin.</text>
+  <text class="m" x="230" y="312">You can change this later at myaccount.microsoft.com.</text>
+
+  <!-- buttons -->
+  <rect x="380" y="346" width="96" height="34" rx="2" fill="#e6eaee"/>
+  <text class="t" x="428" y="368" text-anchor="middle">Cancel</text>
+  <rect x="484" y="346" width="96" height="34" rx="2" fill="#2c3e50"/>
+  <text x="532" y="368" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Accept</text>
+  <rect x="478" y="340" width="108" height="46" rx="5" fill="none" stroke="#42b983" stroke-width="3"/>
+
+  <circle class="call" cx="616" cy="363" r="15"/>
+  <text class="calltxt" x="616" y="368" text-anchor="middle">2</text>
+</svg>

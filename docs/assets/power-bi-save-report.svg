@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .t { font-size: 14px; fill: #2c3e50; }
+    .m { font-size: 12px; fill: #7a8591; }
+    .call { fill: #42b983; }
+    .calltxt { font-size: 13px; font-weight: 700; fill: #fff; }
+  </style>
+  <rect width="800" height="320" rx="8" fill="#e6eaee"/>
+  <rect x="200" y="24" width="400" height="272" rx="6" fill="#fff" stroke="#c9d1d9"/>
+  <text x="228" y="62" font-size="20" font-weight="600" fill="#2c3e50">Save your report</text>
+
+  <text x="228" y="98" class="m">Enter a name for your report</text>
+  <rect x="228" y="106" width="344" height="32" rx="3" fill="#fff" stroke="#42b983" stroke-width="2"/>
+  <text x="238" y="127" class="t">Shipped weight by month</text>
+  <circle class="call" cx="590" cy="122" r="12"/>
+  <text class="calltxt" x="590" y="127" text-anchor="middle">1</text>
+
+  <text x="228" y="168" class="m">Select a destination workspace</text>
+  <rect x="228" y="176" width="344" height="32" rx="3" fill="#fff" stroke="#42b983" stroke-width="2"/>
+  <text x="238" y="197" class="t">ACME</text>
+  <text x="556" y="197" class="t" text-anchor="middle">▾</text>
+  <circle class="call" cx="590" cy="192" r="12"/>
+  <text class="calltxt" x="590" y="197" text-anchor="middle">2</text>
+
+  <rect x="388" y="240" width="88" height="34" rx="3" fill="#2c3e50"/>
+  <text x="432" y="262" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Save</text>
+  <rect x="484" y="240" width="88" height="34" rx="3" fill="#e6eaee"/>
+  <text x="528" y="262" text-anchor="middle" class="t">Cancel</text>
+  <rect x="382" y="234" width="100" height="46" rx="5" fill="none" stroke="#42b983" stroke-width="3"/>
+  <circle class="call" cx="366" cy="257" r="12"/>
+  <text class="calltxt" x="366" y="262" text-anchor="middle">3</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .box { fill: #fff; stroke: #c9d1d9; stroke-width: 1.5; }
+    .hl { fill: #eefaf4; stroke: #42b983; stroke-width: 2; }
+    .t { font-size: 16px; font-weight: 600; fill: #2c3e50; }
+    .s { font-size: 13px; fill: #5a6570; }
+    .a { stroke: #42b983; stroke-width: 2.5; fill: none; }
+    .note { font-size: 12px; fill: #42b983; font-style: italic; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#42b983"/>
+    </marker>
+  </defs>
+  <rect width="800" height="240" fill="#f7f8fa" rx="8"/>
+
+  <!-- Database -->
+  <rect class="box" x="30" y="50" width="200" height="120" rx="8"/>
+  <ellipse cx="130" cy="82" rx="26" ry="8" fill="#e6eaee" stroke="#9aa5b1"/>
+  <path d="M104,82 v26 a26,8 0 0 0 52,0 v-26" fill="#e6eaee" stroke="#9aa5b1"/>
+  <text class="t" x="130" y="140" text-anchor="middle">Your ShipperXL</text>
+  <text class="t" x="130" y="159" text-anchor="middle">database</text>
+
+  <path class="a" d="M235,110 H295" marker-end="url(#arrow)"/>
+  <text class="note" x="265" y="214" text-anchor="middle">refreshed on a</text>
+  <text class="note" x="265" y="229" text-anchor="middle">schedule by Hurkin</text>
+
+  <!-- Workspace with model -->
+  <rect class="box" x="300" y="25" width="200" height="170" rx="8" stroke-dasharray="5 4"/>
+  <text class="s" x="316" y="46">Workspace: ACME</text>
+  <rect class="hl" x="318" y="60" width="164" height="110" rx="6"/>
+  <g fill="#42b983">
+    <rect x="370" y="74" width="16" height="16" rx="2"/>
+    <rect x="392" y="74" width="16" height="16" rx="2" opacity=".6"/>
+    <rect x="414" y="74" width="16" height="16" rx="2" opacity=".35"/>
+  </g>
+  <text class="t" x="400" y="122" text-anchor="middle">SemanticModel</text>
+  <text class="s" x="400" y="142" text-anchor="middle">tables, relationships</text>
+  <text class="s" x="400" y="158" text-anchor="middle">and measures</text>
+
+  <path class="a" d="M505,110 H565" marker-end="url(#arrow)"/>
+  <text class="note" x="535" y="214" text-anchor="middle">you build on top</text>
+
+  <!-- Reports -->
+  <rect class="box" x="570" y="50" width="200" height="120" rx="8"/>
+  <g fill="#9aa5b1">
+    <rect x="612" y="92" width="10" height="22"/>
+    <rect x="627" y="80" width="10" height="34"/>
+    <rect x="642" y="98" width="10" height="16"/>
+    <rect x="657" y="72" width="10" height="42" fill="#42b983"/>
+  </g>
+  <circle cx="712" cy="94" r="20" fill="#e6eaee"/>
+  <path d="M712,94 L712,74 A20,20 0 0 1 731,100 z" fill="#42b983"/>
+  <text class="t" x="670" y="142" text-anchor="middle">Your reports</text>
+  <text class="s" x="670" y="160" text-anchor="middle">dashboards and shares</text>
+</svg>

@@ -4,11 +4,15 @@ There are several ways to report on your own data. Some need advanced skills.
 
 ## Power BI: analysis, not real-time
 
-- Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/), or use the
-  [Power BI service](https://app.powerbi.com) with a Microsoft 365 subscription.
+- Enterprise subscriptions only. Your data comes through a ready-made semantic model.
+- Easiest: [join our Power BI as a guest](power-bi-guest.md). We provide the license
+  and a workspace for your company, and you build reports in your browser. See
+  [Create a Power BI Report](power-bi-create-report.md).
+- Or use your own Power BI: install [Power BI Desktop](https://powerbi.microsoft.com/desktop/),
+  or use the [Power BI service](https://app.powerbi.com) with a Microsoft 365 subscription.
 - The service lets you share reports, build dashboards and mobile views, and
   refresh data on a schedule.
-- See [Using Power BI](power-bi.md) to connect to your database.
+- See [Using Power BI](power-bi.md) for both ways to connect.
 
 ## Report Builder: operational, real-time
 

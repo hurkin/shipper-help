@@ -38,7 +38,9 @@ explains a record's History.
 - [Scheduled Job: Payment Posted](payment-posted-job.md)
 - [Explanation of Rounding](rounding.md)
 - [Create Custom Reports](custom-reports.md), with [Power BI](power-bi.md) or
-  [Report Builder](report-builder.md)
+  [Report Builder](report-builder.md). For Power BI,
+  [join our Power BI as a guest](power-bi-guest.md) and
+  [create a report](power-bi-create-report.md).
 - [ShipperXL APIs](api.md)
 
 See also

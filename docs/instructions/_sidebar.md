@@ -34,6 +34,8 @@
   - [Explanation of Rounding](rounding.md)
   - [Custom Reports](custom-reports.md)
     - [Using Power BI](power-bi.md)
+    - [Join Power BI as a Guest](power-bi-guest.md)
+    - [Create a Power BI Report](power-bi-create-report.md)
     - [Using Report Builder](report-builder.md)
   - [ShipperXL APIs](api.md)
 - **Install and Set Up**

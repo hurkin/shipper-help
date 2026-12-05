@@ -206,6 +206,8 @@ window.SEARCH_PATHS = [
   '/instructions/rounding',
   '/instructions/custom-reports',
   '/instructions/power-bi',
+  '/instructions/power-bi-guest',
+  '/instructions/power-bi-create-report',
   '/instructions/report-builder',
   '/instructions/api',
   '/instructions/implementation-checklist',
@@ -232,4 +234,4 @@ window.SEARCH_PATHS = [
   '/release-notes/2026.1',
   '/release-notes/archive'
 ];
-window.SEARCH_VERSION = '34d0af4b3d3e';
+window.SEARCH_VERSION = '09697adfb493';

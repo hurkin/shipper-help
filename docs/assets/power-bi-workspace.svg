@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .t { font-size: 14px; fill: #2c3e50; }
+    .b { font-size: 14px; font-weight: 600; fill: #2c3e50; }
+    .m { font-size: 12px; fill: #7a8591; }
+    .nav { font-size: 12px; fill: #5a6570; }
+    .call { fill: #42b983; }
+    .calltxt { font-size: 13px; font-weight: 700; fill: #fff; }
+  </style>
+  <rect x="0.75" y="0.75" width="798.5" height="378.5" rx="8" fill="#fff" stroke="#c9d1d9" stroke-width="1.5"/>
+  <path d="M1,9 a8,8 0 0 1 8,-8 h782 a8,8 0 0 1 8,8 v31 H1 z" fill="#2c3e50"/>
+  <text x="20" y="27" font-size="15" font-weight="600" fill="#fff">Power BI</text>
+
+  <!-- left nav -->
+  <rect x="1" y="40" width="86" height="338" fill="#f3f5f7"/>
+  <g class="nav" text-anchor="middle">
+    <rect x="34" y="56" width="20" height="16" rx="3" fill="#c9d1d9"/><text x="44" y="88">Home</text>
+    <rect x="34" y="104" width="20" height="16" rx="3" fill="#c9d1d9"/><text x="44" y="136">Create</text>
+    <rect x="34" y="152" width="20" height="16" rx="3" fill="#c9d1d9"/><text x="44" y="184">Browse</text>
+    <rect x="10" y="196" width="68" height="52" rx="5" fill="#eefaf4" stroke="#42b983" stroke-width="2"/>
+    <rect x="34" y="204" width="20" height="16" rx="3" fill="#42b983"/><text x="44" y="238" font-weight="600" fill="#2c3e50">Workspaces</text>
+  </g>
+  <circle class="call" cx="78" cy="196" r="12"/>
+  <text class="calltxt" x="78" y="201" text-anchor="middle">1</text>
+
+  <!-- workspace flyout -->
+  <rect x="96" y="150" width="170" height="150" rx="6" fill="#fff" stroke="#c9d1d9"/>
+  <text x="110" y="174" class="m">Workspaces</text>
+  <text x="110" y="200" class="t">My workspace</text>
+  <rect x="104" y="212" width="154" height="30" rx="4" fill="#eefaf4" stroke="#42b983" stroke-width="2"/>
+  <text x="114" y="232" class="b">ACME</text>
+  <circle class="call" cx="266" cy="227" r="12"/>
+  <text class="calltxt" x="266" y="232" text-anchor="middle">2</text>
+  <text x="110" y="268" class="m">Named for your company</text>
+
+  <!-- workspace content -->
+  <text x="300" y="76" font-size="20" font-weight="600" fill="#2c3e50">ACME</text>
+  <rect x="300" y="92" width="62" height="26" rx="3" fill="#2c3e50"/>
+  <text x="331" y="110" text-anchor="middle" font-size="12" fill="#fff">+ New</text>
+  <line x1="300" y1="138" x2="780" y2="138" stroke="#e1e5e9"/>
+  <text x="310" y="156" class="m">Name</text>
+  <text x="560" y="156" class="m">Type</text>
+  <text x="680" y="156" class="m">Owner</text>
+  <line x1="300" y1="166" x2="780" y2="166" stroke="#e1e5e9"/>
+
+  <rect x="300" y="170" width="480" height="40" fill="#eefaf4"/>
+  <g fill="#42b983"><rect x="312" y="182" width="5" height="16"/><rect x="319" y="186" width="5" height="12"/><rect x="326" y="180" width="5" height="18"/></g>
+  <text x="342" y="195" class="b">SemanticModel</text>
+  <text x="560" y="195" class="t">Semantic model</text>
+  <text x="680" y="195" class="t">Hurkin</text>
+  <rect x="300" y="170" width="480" height="40" fill="none" stroke="#42b983" stroke-width="2"/>
+  <circle class="call" cx="782" cy="170" r="12"/>
+  <text class="calltxt" x="782" y="175" text-anchor="middle">3</text>
+
+  <line x1="300" y1="250" x2="780" y2="250" stroke="#eef1f4"/>
+  <rect x="312" y="222" width="16" height="16" rx="2" fill="#c9d1d9"/>
+  <text x="342" y="235" class="t">Your reports appear here</text>
+  <text x="560" y="235" class="t">Report</text>
+  <text x="680" y="235" class="t">You</text>
+</svg>
