@@ -12,6 +12,22 @@ ShipperXL has REST APIs for building your own apps and integrations.
 All authentication goes through HAAL, with either an API key or a user name and
 password. For server apps, API keys are preferred.
 
+## API keys
+
+A database owner creates API keys in the Hurkin Console, on the database's
+**Licenses** tab. An **API Key** license signs in as the user it names: it has that
+user's features, narrowed by any roles checked on the key, and sees only the records
+that user can see. It never manages what its user owns. See
+[Create an API key](ai-assistants.md?id=_1-create-an-api-key-database-owner).
+
+**Device** and **Service** keys sign in as no one, for machines and services. Hurkin
+support sets those up.
+
+## AI assistants (MCP)
+
+To connect Claude, Codex, Cursor or another AI assistant to your database,
+see [Connect an AI Assistant (MCP)](ai-assistants.md).
+
 ## A typical user flow
 
 1. The user gives their email address to your app.
@@ -49,5 +65,5 @@ password. For server apps, API keys are preferred.
 
 ## Related
 
-[Using Power BI](power-bi.md) · [Using Report Builder](report-builder.md) ·
+[Connect an AI Assistant (MCP)](ai-assistants.md) · [Using Power BI](power-bi.md) · [Using Report Builder](report-builder.md) ·
 [Create Custom Reports](custom-reports.md)

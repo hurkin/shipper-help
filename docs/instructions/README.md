@@ -41,7 +41,8 @@ explains a record's History.
   [Report Builder](report-builder.md). For Power BI,
   [join our Power BI as a guest](power-bi-guest.md) and
   [create a report](power-bi-create-report.md).
-- [ShipperXL APIs](api.md)
+- [ShipperXL APIs](api.md), and [connect an AI assistant](ai-assistants.md) such as
+  Claude, Codex or Cursor to your database
 
 See also
 [Using the ShipperXL Mobile App with the Kiosk](https://docs.google.com/document/d/1lbXtoBH1YqVAT-fk8ntrYfVBp4zB6iSobUoi1-1ZAIU/edit?usp=sharing).

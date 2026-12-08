@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .t { font-size: 14px; fill: #2c3e50; }
+    .lbl { font-size: 11px; fill: #5a6570; }
+    .m { font-size: 11.5px; fill: #7a8591; }
+    .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 13px; fill: #2c3e50; }
+    .field { fill: #fff; stroke: #b0bac4; }
+    .call { fill: #42b983; }
+    .calltxt { font-size: 13px; font-weight: 700; fill: #fff; }
+  </style>
+  <rect x="0" y="0" width="800" height="520" fill="#6b7580" opacity="0.35" rx="8"/>
+  <rect x="40" y="16" width="720" height="488" rx="6" fill="#fff" stroke="#c9d1d9"/>
+  <text x="64" y="54" font-size="19" font-weight="600" fill="#2c3e50">Add License</text>
+
+  <!-- row 1 -->
+  <rect class="field" x="64" y="76" width="320" height="44" rx="4"/>
+  <rect x="74" y="69" width="76" height="12" fill="#fff"/><text x="78" y="79" class="lbl">License Key</text>
+  <text x="78" y="104" class="mono">3f9c27d0b4e14a8f9e6a5c1d0b7fa71e</text>
+
+  <rect class="field" x="400" y="76" width="320" height="44" rx="4" stroke="#42b983" stroke-width="2"/>
+  <rect x="410" y="69" width="88" height="12" fill="#fff"/><text x="414" y="79" class="lbl">License Type *</text>
+  <text x="414" y="104" class="t">API Key</text>
+  <text x="700" y="104" font-size="12" fill="#5a6570">▾</text>
+  <circle class="call" cx="720" cy="76" r="12"/>
+  <text class="calltxt" x="720" y="81" text-anchor="middle">1</text>
+
+  <!-- row 2 -->
+  <rect class="field" x="64" y="140" width="320" height="44" rx="4" stroke="#42b983" stroke-width="2"/>
+  <rect x="74" y="133" width="106" height="12" fill="#fff"/><text x="78" y="143" class="lbl">Reference Number</text>
+  <text x="78" y="168" class="t">Claude, Jane</text>
+  <circle class="call" cx="384" cy="140" r="12"/>
+  <text class="calltxt" x="384" y="145" text-anchor="middle">2</text>
+
+  <rect class="field" x="400" y="140" width="320" height="44" rx="4" stroke="#42b983" stroke-width="2"/>
+  <rect x="410" y="133" width="44" height="12" fill="#fff"/><text x="414" y="143" class="lbl">User *</text>
+  <text x="414" y="168" class="t">Jane Smith &lt;jane@acme.com&gt;</text>
+  <text x="700" y="168" font-size="12" fill="#5a6570">▾</text>
+  <text x="414" y="200" class="m">The key signs in as this user. Needs a role in this</text>
+  <text x="414" y="214" class="m">database, or to own it or its application.</text>
+  <circle class="call" cx="720" cy="140" r="12"/>
+  <text class="calltxt" x="720" y="145" text-anchor="middle">3</text>
+
+  <!-- row 3 -->
+  <rect class="field" x="64" y="230" width="320" height="44" rx="4"/>
+  <rect x="74" y="223" width="104" height="12" fill="#fff"/><text x="78" y="233" class="lbl">Start (local time)</text>
+  <text x="78" y="258" class="t" fill="#9aa4ae">mm/dd/yyyy --:-- --</text>
+
+  <rect class="field" x="400" y="230" width="320" height="44" rx="4" stroke="#42b983" stroke-width="2"/>
+  <rect x="410" y="223" width="112" height="12" fill="#fff"/><text x="414" y="233" class="lbl">Expires (local time)</text>
+  <text x="414" y="258" class="t">06/30/2027 05:00 PM</text>
+  <circle class="call" cx="720" cy="230" r="12"/>
+  <text class="calltxt" x="720" y="235" text-anchor="middle">4</text>
+
+  <rect x="64" y="294" width="14" height="14" rx="2" fill="#1565c0"/>
+  <path d="M67,301 l3,3 l6,-7" stroke="#fff" stroke-width="2" fill="none"/>
+  <text x="86" y="306" class="t">Active</text>
+
+  <line x1="64" y1="326" x2="736" y2="326" stroke="#e1e5e9"/>
+  <text x="64" y="352" font-size="14" font-weight="700" fill="#2c3e50">Limit to roles (optional)</text>
+  <text x="64" y="374" font-size="12.5" fill="#7a8591">With none checked, the key has its user's features. With some checked, it has only</text>
+  <text x="64" y="391" font-size="12.5" fill="#7a8591">those roles' features, and never more than its user has.</text>
+  <g class="t">
+    <rect x="64" y="406" width="14" height="14" rx="2" fill="#fff" stroke="#7a8591"/><text x="86" y="418">Accounting</text>
+    <rect x="186" y="406" width="14" height="14" rx="2" fill="#fff" stroke="#7a8591"/><text x="208" y="418">Sales</text>
+    <rect x="270" y="406" width="14" height="14" rx="2" fill="#fff" stroke="#7a8591"/><text x="292" y="418">Warehouse</text>
+    <rect x="390" y="406" width="14" height="14" rx="2" fill="#fff" stroke="#7a8591"/><text x="412" y="418">Customer</text>
+  </g>
+  <rect x="56" y="336" width="684" height="94" rx="5" fill="none" stroke="#42b983" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle class="call" cx="740" cy="336" r="12"/>
+  <text class="calltxt" x="740" y="341" text-anchor="middle">5</text>
+
+  <!-- actions -->
+  <text x="586" y="474" font-size="13" font-weight="600" fill="#1565c0">CANCEL</text>
+  <rect x="654" y="452" width="82" height="34" rx="4" fill="#1565c0"/>
+  <text x="695" y="474" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">SAVE</text>
+  <circle class="call" cx="736" cy="452" r="12"/>
+  <text class="calltxt" x="736" y="457" text-anchor="middle">6</text>
+</svg>

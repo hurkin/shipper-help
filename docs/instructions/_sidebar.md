@@ -38,6 +38,7 @@
     - [Create a Power BI Report](power-bi-create-report.md)
     - [Using Report Builder](report-builder.md)
   - [ShipperXL APIs](api.md)
+    - [Connect an AI Assistant (MCP)](ai-assistants.md)
 - **Install and Set Up**
   - [Implementation Checklist](implementation-checklist.md)
   - [Set Up a New Database](new-database.md)

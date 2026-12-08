@@ -210,6 +210,7 @@ window.SEARCH_PATHS = [
   '/instructions/power-bi-create-report',
   '/instructions/report-builder',
   '/instructions/api',
+  '/instructions/ai-assistants',
   '/instructions/implementation-checklist',
   '/instructions/new-database',
   '/instructions/hardware',
@@ -240,4 +241,4 @@ window.SEARCH_PATHS = [
   '/release-notes/2026.1',
   '/release-notes/archive'
 ];
-window.SEARCH_VERSION = '026782cfeab5';
+window.SEARCH_VERSION = 'e833a52a7eaa';

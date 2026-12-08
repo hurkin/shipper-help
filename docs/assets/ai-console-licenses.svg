@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .t { font-size: 13px; fill: #2c3e50; }
+    .b { font-size: 13px; font-weight: 600; fill: #2c3e50; }
+    .m { font-size: 12px; fill: #7a8591; }
+    .tab { font-size: 12px; fill: #5a6570; letter-spacing: 0.3px; }
+    .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 12px; fill: #2c3e50; }
+    .call { fill: #42b983; }
+    .calltxt { font-size: 13px; font-weight: 700; fill: #fff; }
+  </style>
+  <rect x="0.75" y="0.75" width="798.5" height="328.5" rx="8" fill="#fff" stroke="#c9d1d9" stroke-width="1.5"/>
+  <path d="M1,9 a8,8 0 0 1 8,-8 h782 a8,8 0 0 1 8,8 v35 H1 z" fill="#1565c0"/>
+  <text x="20" y="29" font-size="16" font-weight="600" fill="#fff">Hurkin Console</text>
+
+  <!-- header -->
+  <text x="22" y="76" font-size="18" fill="#5a6570">←</text>
+  <text x="50" y="78" font-size="20" font-weight="700" fill="#2c3e50">ACME</text>
+  <rect x="124" y="62" width="60" height="22" rx="11" fill="#2e7d32"/>
+  <text x="154" y="77" text-anchor="middle" font-size="12" fill="#fff">Active</text>
+  <line x1="20" y1="94" x2="780" y2="94" stroke="#e1e5e9"/>
+
+  <!-- tabs -->
+  <g class="tab">
+    <text x="24" y="120">OVERVIEW</text>
+    <text x="112" y="120" font-weight="700" fill="#1565c0">LICENSES</text>
+    <text x="196" y="120">OWNERS</text>
+    <text x="266" y="120">ROLES</text>
+    <text x="326" y="120">USERS</text>
+    <text x="386" y="120">USER LOGS</text>
+    <text x="474" y="120">DATABASE LOGS</text>
+    <text x="590" y="120">VARIABLES</text>
+    <text x="676" y="120">CONFIGURATION</text>
+  </g>
+  <rect x="104" y="128" width="78" height="2.5" fill="#1565c0"/>
+  <line x1="20" y1="130" x2="780" y2="130" stroke="#e1e5e9"/>
+  <rect x="100" y="102" width="86" height="30" rx="4" fill="none" stroke="#42b983" stroke-width="2"/>
+  <circle class="call" cx="186" cy="102" r="12"/>
+  <text class="calltxt" x="186" y="107" text-anchor="middle">1</text>
+
+  <!-- licenses heading + button -->
+  <text x="24" y="166" font-size="15" font-weight="700" fill="#2c3e50">Licenses</text>
+  <rect x="660" y="148" width="118" height="28" rx="4" fill="#fff" stroke="#1565c0"/>
+  <text x="719" y="167" text-anchor="middle" font-size="12" font-weight="600" fill="#1565c0">+ ADD LICENSE</text>
+  <circle class="call" cx="778" cy="148" r="12"/>
+  <text class="calltxt" x="778" y="153" text-anchor="middle">2</text>
+
+  <!-- grid -->
+  <rect x="20" y="186" width="760" height="124" rx="4" fill="#fff" stroke="#e1e5e9"/>
+  <g class="m" font-weight="600">
+    <text x="32" y="208">License Key</text>
+    <text x="300" y="208">Reference</text>
+    <text x="430" y="208">Type</text>
+    <text x="530" y="208">User</text>
+    <text x="700" y="208">Active</text>
+  </g>
+  <line x1="20" y1="218" x2="780" y2="218" stroke="#e1e5e9"/>
+
+  <text x="300" y="242" class="t">ACME</text>
+  <text x="430" y="242" class="t">Database</text>
+  <text x="712" y="242" class="t">✓</text>
+  <line x1="20" y1="256" x2="780" y2="256" stroke="#eef1f4"/>
+
+  <rect x="21" y="257" width="758" height="38" fill="#eefaf4"/>
+  <text x="32" y="281" class="mono">3f9c27d0b4e14a8f9e6a5c1d0b7fa71e</text>
+  <text x="300" y="281" class="t">Claude, Jane</text>
+  <text x="430" y="281" class="t">API Key</text>
+  <text x="530" y="281" class="t">jane@acme.com</text>
+  <text x="712" y="281" class="t">✓</text>
+  <rect x="26" y="263" width="262" height="26" rx="3" fill="none" stroke="#42b983" stroke-width="2"/>
+  <circle class="call" cx="288" cy="263" r="12"/>
+  <text class="calltxt" x="288" y="268" text-anchor="middle">3</text>
+</svg>

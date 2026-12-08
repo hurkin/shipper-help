@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <style>
+    .t { font-size: 14px; fill: #2c3e50; }
+    .b { font-size: 14px; font-weight: 600; fill: #2c3e50; }
+    .m { font-size: 12px; fill: #7a8591; }
+    .nav { font-size: 13px; fill: #3a4550; }
+    .call { fill: #42b983; }
+    .calltxt { font-size: 13px; font-weight: 700; fill: #fff; }
+  </style>
+  <rect x="0.75" y="0.75" width="798.5" height="338.5" rx="8" fill="#fff" stroke="#c9d1d9" stroke-width="1.5"/>
+  <path d="M1,9 a8,8 0 0 1 8,-8 h782 a8,8 0 0 1 8,8 v35 H1 z" fill="#1565c0"/>
+  <text x="196" y="29" font-size="16" font-weight="600" fill="#fff">Hurkin Console</text>
+  <circle cx="770" cy="22" r="11" fill="#fff" opacity="0.85"/>
+
+  <!-- left nav -->
+  <rect x="1" y="44" width="176" height="294" fill="#f6f8fa"/>
+  <line x1="177" y1="44" x2="177" y2="338" stroke="#e1e5e9"/>
+  <text x="18" y="70" font-size="14" font-weight="700" fill="#2c3e50">Console</text>
+  <g class="nav">
+    <rect x="8" y="84" width="162" height="30" rx="4" fill="#e3edf9"/>
+    <text x="20" y="104" font-weight="600" fill="#1565c0">Dashboard</text>
+    <text x="20" y="140">Change Password</text>
+    <text x="20" y="172">Request Database</text>
+    <text x="20" y="204">My Activity</text>
+    <text x="20" y="236">My Databases</text>
+  </g>
+
+  <!-- content -->
+  <text x="200" y="82" font-size="20" font-weight="700" fill="#2c3e50">My Databases</text>
+  <text x="200" y="114" font-size="15" fill="#7a8591">ShipperXL</text>
+
+  <!-- database card (owner) -->
+  <rect x="200" y="130" width="260" height="120" rx="6" fill="#fff" stroke="#42b983" stroke-width="2.5"/>
+  <text x="216" y="160" font-size="17" font-weight="700" fill="#2c3e50">ACME</text>
+  <rect x="278" y="145" width="62" height="22" rx="11" fill="#fff" stroke="#1565c0"/>
+  <text x="309" y="160" text-anchor="middle" font-size="12" fill="#1565c0">★ Owner</text>
+  <rect x="388" y="145" width="60" height="22" rx="11" fill="#2e7d32"/>
+  <text x="418" y="160" text-anchor="middle" font-size="12" fill="#fff">Active</text>
+  <rect x="216" y="180" width="80" height="22" rx="11" fill="#eceff1"/>
+  <text x="256" y="195" text-anchor="middle" font-size="12" fill="#3a4550">Production</text>
+  <text x="216" y="226" class="m">Server: …</text>
+  <circle class="call" cx="460" cy="130" r="12"/>
+  <text class="calltxt" x="460" y="135" text-anchor="middle">1</text>
+
+  <!-- another card -->
+  <rect x="480" y="130" width="260" height="120" rx="6" fill="#fff" stroke="#c9d1d9"/>
+  <text x="496" y="160" font-size="17" font-weight="700" fill="#2c3e50">ACME-TEST</text>
+  <rect x="668" y="145" width="60" height="22" rx="11" fill="#2e7d32"/>
+  <text x="698" y="160" text-anchor="middle" font-size="12" fill="#fff">Active</text>
+  <rect x="496" y="180" width="50" height="22" rx="11" fill="#eceff1"/>
+  <text x="521" y="195" text-anchor="middle" font-size="12" fill="#3a4550">Test</text>
+  <text x="496" y="226" class="m">Server: …</text>
+
+  <text x="200" y="290" class="t">Click the database you own. It is marked <tspan font-weight="600">Owner</tspan>.</text>
+</svg>
