@@ -26,7 +26,8 @@ support sets those up.
 ## AI assistants (MCP)
 
 To connect Claude, Codex, Cursor or another AI assistant to your database,
-see [Connect an AI Assistant (MCP)](ai-assistants.md).
+see [Connect an AI Assistant (MCP)](ai-assistants.md). The MCP server takes an API Key
+license's key in an `api-key` header only, not a Bearer token.
 
 ## A typical user flow
 

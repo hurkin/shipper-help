@@ -77,7 +77,8 @@ You need your API key from step 1. The server's address is:
 https://api.shipperxl.com/mcp
 ```
 
-Send the key in an `api-key` header. In the examples below, replace `YOUR_KEY` with
+Send the key in an `api-key` header. The MCP server doesn't take a Bearer token, even
+though the rest of the Shipper API does. In the examples below, replace `YOUR_KEY` with
 your key.
 
 **ChatGPT can't connect yet.** Use one of the apps below.
