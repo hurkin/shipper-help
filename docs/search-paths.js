@@ -227,6 +227,12 @@ window.SEARCH_PATHS = [
   '/instructions/label-printer',
   '/instructions/test-versions',
   '/instructions/billing',
+  '/release-notes/2026.4f',
+  '/release-notes/2026.4e',
+  '/release-notes/2026.4d',
+  '/release-notes/2026.4c',
+  '/release-notes/2026.4b',
+  '/release-notes/2026.4a',
   '/release-notes/2026.4',
   '/release-notes/2026.3',
   '/release-notes/2026-05-database-migrations',
@@ -234,4 +240,4 @@ window.SEARCH_PATHS = [
   '/release-notes/2026.1',
   '/release-notes/archive'
 ];
-window.SEARCH_VERSION = '09697adfb493';
+window.SEARCH_VERSION = '026782cfeab5';

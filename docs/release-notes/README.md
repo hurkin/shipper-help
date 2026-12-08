@@ -6,7 +6,13 @@
 
 | Release | Deployment Date |
 | ------- | -------- |
-| [2026.4](2026.4.md) | October 31, 2026 <br> Latest patch: [November 25, 2026](2026.4.md) |
+| [2026.4f](2026.4f.md) | Not yet scheduled |
+| [2026.4e](2026.4e.md) | December 3–4, 2026 |
+| [2026.4d](2026.4d.md) | November 25, 2026 |
+| [2026.4c](2026.4c.md) | November 19, 2026 |
+| [2026.4b](2026.4b.md) | November 12, 2026 |
+| [2026.4a](2026.4a.md) | November 4, 2026 |
+| [2026.4](2026.4.md) | October 31, 2026 |
 | [2026.3](2026.3.md) | July 1, 2026 |
 | [Database Migrations](2026-05-database-migrations.md) | May 25, 2026 |
 | [2026.2](2026.2.md) | March 25, 2026 |

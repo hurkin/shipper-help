@@ -66,6 +66,8 @@
       font-weight: 700;
     }
     .markdown-section .web-cta-more { font-size: .9em; color: #616161; }
+    /* ShipperXL Desktop: the note under a web app link (see the plugin below) */
+    .markdown-section .desktop-link-note { display: block; font-size: .9em; color: #616161; }
   </style>
 </head>
 <body>
@@ -163,6 +165,42 @@
             return content.split(/(^```[\s\S]*?^```|`[^`\n]*`)/m).map(function (part, i) {
               return i % 2 ? part : part.replace(/!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g, embed);
             }).join('');
+          });
+        },
+        // ShipperXL Desktop shows this site in WebView2 (window.chrome.webview),
+        // where a link to the web app opens another WebView2 window, not the
+        // user's browser. A page can't open the default browser, so there a link
+        // to app.shipperxl.com asks Windows to open it in Microsoft Edge (the
+        // microsoft-edge: scheme; WebView2 asks the user first) and copies the
+        // address for any other browser. Framed pages are already in the web app.
+        function (hook) {
+          var desktop = !framed && !!(window.chrome && window.chrome.webview);
+          if (!desktop) return;
+          function note(a, copied) {
+            var n = a.nextElementSibling;
+            if (!n || !n.classList.contains('desktop-link-note')) {
+              n = document.createElement('span');
+              n.className = 'desktop-link-note';
+              a.parentNode.insertBefore(n, a.nextSibling);
+            }
+            n.textContent = copied
+              ? ' Opening in Microsoft Edge. The address is copied too: paste it into any other browser.'
+              : ' Opening in Microsoft Edge. For another browser, copy this address: ' + a.href;
+          }
+          hook.doneEach(function () {
+            var links = document.querySelectorAll('.markdown-section a[href^="https://app.shipperxl.com"]');
+            Array.prototype.forEach.call(links, function (a) {
+              a.removeAttribute('target');
+              a.addEventListener('click', function (e) {
+                e.preventDefault();
+                var url = a.href;
+                var copy = navigator.clipboard && navigator.clipboard.writeText
+                  ? navigator.clipboard.writeText(url).then(function () { return true; }, function () { return false; })
+                  : Promise.resolve(false);
+                copy.then(function (copied) { note(a, copied); });
+                location.href = 'microsoft-edge:' + url;
+              });
+            });
           });
         }
       ]
