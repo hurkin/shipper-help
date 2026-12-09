@@ -183,23 +183,28 @@ server can connect the same way.
 - **Answer totals and trends** over time from the reporting data, which reloads every
   3 hours. Only your own staff get this: the reporting data isn't limited by company,
   so a customer's or vendor's key doesn't have it.
-- **Change one record at a time,** where the user's roles allow it: agreements,
-  bookings, open bills, queue membership, cargo, scale tickets, work orders,
-  inspections, companies and their contacts and addresses, price lists and SKUs, with their lines and
+- **Create or change one record at a time,** where the user's roles allow it:
+  agreements, bookings, open bills, cargo, work orders, inspections, companies and
+  their contacts and addresses, queue membership, SKUs, price and cost lists, inventory
+  counts, assets, custom field values, and carrier contract notes, with their lines and
   notes. The assistant first shows what would change and saves nothing; it saves only
   after you agree. A save can send the notifications set up for that record, just as
   the same save in the web app does.
+- **Number new records as the web app does.** A new agreement, booking, bill, cargo,
+  work order or SKU gets its next number when you agree to the save, unless you give
+  it one; a preview uses up no number. A new agreement, bill or booking joins its
+  starting queues.
 
 It can't:
 
 - send email or text messages of its own, or delete anything;
-- create agreements, bookings, bills, cargo, work orders, scale tickets or SKUs (the
-  web app numbers them, so create them there; changing existing ones is fine);
 - change your own company or its contacts;
 - complete or post a bill, or change one that is completed or posted;
-- change payments, carrier contracts, notifications, queue setup, settings or
-  reference data;
-- receive, move or ship inventory, create invoices, or make bulk changes.
+- create or change scale tickets;
+- remove an inspection's related items;
+- change payments, carrier contracts (their notes are fine), documents, attachments,
+  items, notifications, queue setup, settings or reference data;
+- receive, move or ship inventory, or make bulk changes.
 
 Ask it, and it says so; do these in the web app.
 
@@ -214,6 +219,9 @@ A key can make 60 requests a minute and 30 saves an hour.
 - **Report links are private.** A report link opens that report, as you, for anyone who
   has it, until your sign-in expires (about 18 hours). Download the file and share that
   instead.
+- **Agree within 30 minutes.** A preview can be saved for 30 minutes, and only if
+  nobody has changed the record since. After that, ask the assistant to show the
+  change again.
 - **Check what it tells you.** Assistants can misread a question or a result. Ask for
   the record numbers and links behind an answer, and check anything that matters before
   you act on it.
@@ -229,6 +237,9 @@ A key can make 60 requests a minute and 30 saves an hour.
 - **No analytics tools:** the key's user isn't one of your own staff. See
   [User Accounts](user-accounts.md).
 - **"Too many calls":** wait the time it gives and try again.
+- **The assistant can't save a change you agreed to,** or says it has no
+  `preview_token`: its list of ShipperXL tools is older than the server's. Reconnect
+  ShipperXL in your app (in Claude Code, type `/mcp`), then ask again.
 
 ## Related
 
