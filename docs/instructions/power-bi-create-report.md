@@ -1,6 +1,6 @@
 # Create a Power BI Report
 
-A report is a set of pages of charts, tables and filters built on `SemanticModel`.
+A report is a set of pages of charts, tables and filters built on `ShipperXL-Datamart`.
 You pick fields from the model and Power BI does the math. These steps use Power BI
 in your browser as a [guest in our Power BI](power-bi-guest.md). Enterprise
 subscriptions only.
@@ -9,12 +9,12 @@ subscriptions only.
 
 1. Open Power BI with the guest link from
    [Join Our Power BI as a Guest](power-bi-guest.md) and go to your company's workspace.
-2. On **SemanticModel**, click **…** (More options).
+2. On **ShipperXL-Datamart**, click **…** (More options).
 3. Choose **Create report**.
 
    ![[power-bi-create-report.svg|600]]
 
-You can also open SemanticModel and choose **Create a report > Start from scratch**.
+You can also open ShipperXL-Datamart and choose **Create a report > Start from scratch**.
 **Auto-create** builds a quick starter report you can then edit.
 
 ## The report editor
@@ -52,13 +52,13 @@ Table and field names in your model may differ from these examples. Search the
 1. Click **Save**, enter a name and choose your company's workspace.
 
    ![[power-bi-save-report.svg|600]]
-2. The report appears in the workspace next to SemanticModel. Everyone with access to
+2. The report appears in the workspace next to ShipperXL-Datamart. Everyone with access to
    the workspace can open it.
 3. To show it to someone else, use **Share** at the top of the report. They need
    access through us: ask [support@shipperxl.com](mailto:support@shipperxl.com).
 4. To pin a visual to a dashboard, hover over it and click the pin.
 
-Hurkin refreshes SemanticModel on a schedule, so the data isn't real-time. Your
+Hurkin refreshes ShipperXL-Datamart on a schedule, so the data isn't real-time. Your
 reports show the latest refresh when you open them.
 
 ## Power BI Desktop (advanced)
@@ -66,12 +66,12 @@ reports show the latest refresh when you open them.
 If you prefer Power BI Desktop:
 
 1. Sign in to Power BI Desktop (top right) with your guest work email.
-2. Choose **Get data > Power BI semantic models** and pick SemanticModel from your
+2. Choose **Get data > Power BI semantic models** and pick ShipperXL-Datamart from your
    company's workspace.
 3. Build the report, then **Publish** it to the same workspace.
 
 Desktop sometimes signs a guest in to their own organization and won't list
-SemanticModel. In that case, use the browser, or contact
+ShipperXL-Datamart. In that case, use the browser, or contact
 [support@shipperxl.com](mailto:support@shipperxl.com).
 
 ## Tips

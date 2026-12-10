@@ -1,7 +1,7 @@
 # Join Our Power BI as a Guest
 
 As a guest, you sign in to Hurkin's Power BI with your own work email. Your company
-gets a workspace, named for your company, that holds `SemanticModel`, and you build
+gets a workspace, named for your company, that holds `ShipperXL-Datamart`, and you build
 reports there. Enterprise subscriptions only.
 
 ## Before you start
@@ -50,7 +50,7 @@ company's Power BI, where you won't find your workspace.
 
 1. Click **Workspaces** on the left.
 2. Choose the workspace named for your company, for example **ACME**.
-3. You'll see **SemanticModel**, plus any reports you and your colleagues have saved.
+3. You'll see **ShipperXL-Datamart**, plus any reports you and your colleagues have saved.
 
    ![[power-bi-workspace.svg|600]]
 

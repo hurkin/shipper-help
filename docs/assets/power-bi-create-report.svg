@@ -19,7 +19,7 @@
 
   <rect x="30" y="134" width="740" height="40" fill="#f7f8fa"/>
   <g fill="#42b983"><rect x="42" y="146" width="5" height="16"/><rect x="49" y="150" width="5" height="12"/><rect x="56" y="144" width="5" height="18"/></g>
-  <text x="72" y="159" class="b">SemanticModel</text>
+  <text x="72" y="159" class="b">ShipperXL-Datamart</text>
   <!-- more options -->
   <rect x="300" y="142" width="30" height="24" rx="3" fill="#eefaf4" stroke="#42b983" stroke-width="2"/>
   <text x="315" y="159" text-anchor="middle" font-size="16" font-weight="700" fill="#2c3e50">…</text>

@@ -34,7 +34,7 @@
     <rect x="392" y="74" width="16" height="16" rx="2" opacity=".6"/>
     <rect x="414" y="74" width="16" height="16" rx="2" opacity=".35"/>
   </g>
-  <text class="t" x="400" y="122" text-anchor="middle">SemanticModel</text>
+  <text class="t" x="400" y="122" text-anchor="middle" font-size="14">ShipperXL-Datamart</text>
   <text class="s" x="400" y="142" text-anchor="middle">tables, relationships</text>
   <text class="s" x="400" y="158" text-anchor="middle">and measures</text>
 

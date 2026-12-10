@@ -241,4 +241,4 @@ window.SEARCH_PATHS = [
   '/release-notes/2026.1',
   '/release-notes/archive'
 ];
-window.SEARCH_VERSION = 'c43bc1eb7d5b';
+window.SEARCH_VERSION = '51aa91140624';
