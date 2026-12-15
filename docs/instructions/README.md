@@ -7,7 +7,6 @@ explains a record's History.
 ## Day to day
 
 - [Create a Sales Order](sales-orders.md)
-- [Create a Quick Sale](quick-sale.md)
 - [Create a Booking](bookings.md)
 - [Enter a Purchase Contract](purchase-contracts.md)
 - [Work Orders and the Scheduler](work-orders.md)
@@ -73,7 +72,7 @@ Some quick answers:
 - **Add work orders to an invoice:** create the invoice from the sales order.
 - **Kick out bales when the SKU is known:** move them to a kick-out location.
 - **Kick out bales when the SKU isn't known:** move them to a kick-out SKU.
-- **Sell chaff:** use a quick sale.
+- **Sell chaff:** use a [quick sale](../context/A009.md).
 
 ## Install and set up
 

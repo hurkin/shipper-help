@@ -13,16 +13,19 @@ mean the same record. The booking number from the shipline is its identifier.
      **POD** (port of discharge) and **DLV** (place of delivery), each with its
      planned and actual dates. The arrows over the legs show the days from one
      leg to the next, in red if the dates are out of order.
-   - The cut-offs, each just above its leg's departure, then empty pickup (IPI)
-     and receiving (POL).
+   - The cut-offs, such as **Documents Due**, each just above its leg's departure,
+     then empty pickup (IPI) and receiving (POL).
    - Vessel, voyage, container class and type, and quantity.
    - Memos and references, at the bottom.
-4. On **Freight**, enter the shipper and forwarder, documents due, the freight
-   class, the bill of lading and the ITN, and pick the **Estimated Freight Rate**.
+4. On **Freight**, enter the shipper and forwarder, the freight class, the
+   bill of lading and the ITN, and pick the **Estimated Freight Rate**.
    See [Bookings](../context/B008.md?id=freight-rate).
 5. On **Fulfillment**, use **Add line item** to put each sales line (and purchase
    line, for back-to-back trades) on the booking, and enter the assigned
    quantities.
+
+   ![[booking-fulfillment.png]]
+
 6. Click **Save**.
 
 ![[booking-general.png]]
@@ -37,8 +40,11 @@ save.
 
 ## Adding containers
 
-On **Freight**, click **Add cargo** for each container. Enter the container number
-(or leave it blank for the next cargo number) and the container type.
+Click **New Cargo**, at the top of the booking, for each container. Enter the
+container number (or leave it blank for the next cargo number) and the container
+type. The booking's cargo is listed on **Freight**.
+
+![[booking-freight.png]]
 
 Each new cargo picks up the booking's lines. A sales line priced per container is
 marked fulfilled with 1. Every other line is put on the cargo with a quantity of 0

@@ -21,6 +21,9 @@ a booking are already here. Search by booking or container number.
 6. On **Work Orders**, add or finish the loading work.
 7. On **Inventory**, take the product off inventory. Scan each tag to deduct its
    whole balance, or pick a SKU and source location to deduct what is there.
+
+   ![[cargo-inventory-outbound.png|700]]
+
 8. On **Contents**, click **Copy from inventory** or **Copy from order** to list what
    the container holds for the documents.
 9. Enter **Loaded** when loading is finished. Save, then print the **Cargo Bill of
@@ -41,6 +44,8 @@ a booking are already here. Search by booking or container number.
 opening the cargo. Choose the work order, scan tags (each goes whole) or pick a SKU
 and choose how much to take from each location, then click **Ship**. The rows are
 recorded on the work order's cargo. Shipping starts the work order if it hadn't started.
+
+![[ship-inventory.png|700]]
 
 See also: [Outbound Cargo](../context/B003.md), [Ship Inventory](../context/M05.md),
 [Move Cargo to Another Booking](move-cargo.md).

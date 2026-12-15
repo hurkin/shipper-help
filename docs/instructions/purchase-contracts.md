@@ -21,6 +21,9 @@ as the buy side of a back-to-back trade.
      **Copy From Other Line Items** copies another line's costs. The **Auto Bill**
      box does nothing on its own. It is read by scheduled jobs that support sets up
      for you. See [Variable Costs](../context/A004.md?id=variable-costs).
+
+   ![[purchase-line-variable-costs.png|700]]
+
 5. Click **Save**, then use **Reports** to print the **Agreement** for the seller.
 
 ## Good to know

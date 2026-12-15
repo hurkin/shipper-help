@@ -24,6 +24,8 @@ Then fill in its section, and the account names Shipper posts with, in **Admin >
 Settings** on the **Accounting** tab. For QuickBooks Online, connect your QuickBooks
 company there with **Connect to QuickBooks**. See [Settings](../context/settings.md).
 
+![[settings-accounting.png|700]]
+
 ## How accounting codes are chosen
 
 Each bill and invoice line with an item gets an accounting item number, class and

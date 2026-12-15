@@ -15,8 +15,14 @@
    - Enter the **Quantity Ordered** and the **Unit Type** (Each or Container).
    - The **Sales Amount** fills in from your price list when one matches. You can
      overwrite it.
+
+   ![[sales-order-line.png|600]]
+
 6. If the sale already has a booking, open the line, go to **Assignments**, and
    assign it to the booking with a quantity and work zone.
+
+   ![[sales-order-line-assignments.png|700]]
+
 7. Click **Save**.
 8. Use **Reports** to print the **Agreement** report and send it to your customer.
 
@@ -36,5 +42,5 @@
    pick the line from the other agreement, and enter its quantities.
 3. Save.
 
-See also: [Sales Orders](../context/A004.md), [Quick Sale](quick-sale.md),
+See also: [Sales Orders](../context/A004.md), [Quick Sale](../context/A009.md),
 [Create Invoices](create-invoices.md).

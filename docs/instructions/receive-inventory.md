@@ -18,6 +18,9 @@ you why each match was outside your view.
    **Received** date and time, and **Unloaded** once the truck is unloaded.
 3. On **Scale Ticket**, choose the scale and add the ticket. Enter or capture the
    gross and tare weights, and the driver in **Driver**.
+
+   ![[cargo-scale-ticket.png|700]]
+
 4. On **Inventory**, type the SKU (or the supplier's SKU) and click **Find**. Shipper
    finds the purchase line and puts it on the cargo. If several lines match, pick
    one.
@@ -26,6 +29,9 @@ you why each match was outside your view.
 6. Back on **Inventory**, enter how many tags to print and, if you know it, the
    receipt location. Click **Add Tags**. The fulfilled quantity is split evenly
    across the tags. For example, 8 tags for 448 bales gives 56 bales each.
+
+   ![[cargo-inventory-inbound.png|700]]
+
 7. On **Work Orders**, add or finish the work done on the load (trucking,
    unloading).
 8. Save, then use **Reports** for the tags, inspection report or scale weight
@@ -55,6 +61,8 @@ printed earlier:
    one at a time.
 3. Click **Receive**. Every line is checked first. If any line fails, nothing is
    received and the failing lines are marked.
+
+![[receive-inventory.png|700]]
 
 Receiving sets the cargo's **Received** (and, for inbound cargo, **Unloaded**) time
 if it was empty, and starts the work order if it hadn't started.

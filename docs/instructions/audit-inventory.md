@@ -6,6 +6,9 @@
   many people or mobile scanners are recording inventory.
 - **Look at one SKU:** open it in **Lists > SKUs**. The **Ledger** tab lists every
   transaction with running raw, processed and weight balances.
+
+  ![[sku-ledger.png]]
+
 - **Move inventory:** use [Move Inventory](move-inventory.md).
 - **Correct inventory:** fix the row on the cargo or work order it belongs to, or add
   an [inventory adjustment](../context/I012.md) in ShipperXL Desktop.
@@ -21,6 +24,9 @@ time:
    that time.
 3. Enter the counted raw and processed quantities, add rows for anything found
    that wasn't listed, and remove rows that weren't found.
+
+   ![[physical-inventory.png]]
+
 4. Save.
 
 Counts don't change inventory. Compare them with reports such as **Physical

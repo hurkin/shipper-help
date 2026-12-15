@@ -47,6 +47,8 @@ mailbox Shipper sends from.
 An administrator enters these in **Admin > Settings**, **Email** tab. Click **Test
 connection** to check them. See [Settings](../context/settings.md).
 
+![[settings-email.png|700]]
+
 ## Email attachments from a record
 
 Every **Attachments** tab in the web app can email its files: on agreements, bills,
@@ -62,6 +64,9 @@ inspections.
 4. **Subject** starts as the record, such as *Cargo ABCD1234567* or
    *Sales Order 123456*. Change it if you like.
 5. Write the message. It can have bold, italic, underline, lists and links.
+
+   ![[email-attachments.png|600]]
+
 6. Click **Send**. Shipper says how many people it was sent to.
 
 - **It comes from Shipper's mailbox,** the outbound address set up in

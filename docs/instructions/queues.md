@@ -9,18 +9,21 @@ a path that every booking, order or bill follows.
 1. Open **Queues** under Inbound, Processing, Outbound or Documentation. Each lists
    the queues for that stage, with how many items are waiting and how many are
    overdue.
+
+   ![[queues.png|700]]
+
 2. Open a queue. Items waiting longer than the queue allows are marked overdue.
 3. Open an item and do your part.
 4. Back in the queue, select the items you finished and click **Next Queue**. They
    move to the next queue. If there is no next queue, they leave the queue.
+
+   ![[queue.png]]
 
 You can also add a record to a queue, or take it out, with the **Queues** button on
 the record itself.
 
 **Set Completed** stamps a Completed date on the selected items. Posted items are
 skipped.
-
-![[queue.png]]
 
 ## Good to know
 

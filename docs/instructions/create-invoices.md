@@ -14,9 +14,15 @@ Shipper builds the invoice from what has been fulfilled and saves it straight aw
 2. On a sales order, click **Create Invoice**. On a booking, open **Invoices** and
    click **Create Invoice with Item Descriptions** or **Create Invoice with
    Contents Descriptions**.
+
+   ![[booking-invoices.png|700]]
+
 3. If an invoice already exists, Shipper names it and asks whether to create
    another.
 4. The new invoice opens. Check it, change what you need, and save.
+
+   ![[invoice-lines.png|700]]
+
 5. Use **Reports** on the invoice to print the **Bill** or **Commercial Invoice**.
 
 ## How the lines are built

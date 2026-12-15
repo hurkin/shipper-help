@@ -24,7 +24,7 @@ This is the help site for [ShipperXL](https://shipperxl.com), which is a flagshi
 | Forgot your password? | [Reset it here](https://secure.hurkin.com/haal/forgot-password) or [manage your Hurkin account](https://secure.hurkin.com)|
 | Need supplies? | See [Hardware and Supplies](instructions/hardware.md) |
 | Don't have a database yet? | [Start a free trial](https://secure.hurkin.com/haal/signup). See also [billing](instructions/billing.md) and [pricing](https://shipperxl.com/#signup) |
-| Installing ShipperXL? | [Windows Desktop](instructions/install-desktop.md) <br> [Mobile App](instructions/install-mobile.md) <br> [Scale Kiosk](instructions/install-kiosk.md) <br> Web App: nothing to install, open [app.shipperxl.com](https://app.shipperxl.com) |
+| Installing ShipperXL? | [Web App](https://app.shipperxl.com): nothing to install, opens in your browser <br> [Mobile App](instructions/install-mobile.md): Android, iPhone and iPad <br> [Scale Kiosk](instructions/install-kiosk.md): self-service at the scale <br> [Desktop App](instructions/install-desktop.md): Windows 10 and 11 |
 | All other questions | email [support@shipperxl.com](mailto:support@shipperxl.com) |
 
 <a href="#/release-notes/2026.4"><img src="https://hurkinapps.blob.core.windows.net/apps/images/2026-4.jpg" alt="2026.4 release" width="550"></a>

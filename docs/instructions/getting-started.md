@@ -34,7 +34,7 @@ Read [How Shipper Works](how-shipper-works.md) for how these records connect.
 
 | Question | Where to go |
 |---|---|
-| What am I selling? | [Create a Sales Order](sales-orders.md) or a [Quick Sale](quick-sale.md) |
+| What am I selling? | [Create a Sales Order](sales-orders.md) or a [Quick Sale](../context/A009.md) |
 | Is there an ocean booking? | [Create a Booking](bookings.md) |
 | What am I buying? | [Enter a Purchase Contract](purchase-contracts.md) |
 | What work am I doing? | [Work Orders and the Scheduler](work-orders.md) |
@@ -47,15 +47,43 @@ Read [How Shipper Works](how-shipper-works.md) for how these records connect.
 
 ## Getting around the web app
 
+Every record opens on a page laid out like this one:
+
+![[web-record-page.png]]
+
+1. **Tabs** hold the parts of the record. A number shows how many of something a tab
+   has.
+2. **Save** saves your edits on the page. A window you open from it, such as an
+   order's line, has its own **Save**.
+3. **Unsaved changes** shows while you have edits. Leaving the page, refreshing or
+   signing out asks first.
+4. **Actions** for the record: add it to a queue, clone it, print its reports or
+   delete it.
+5. **History** shows who changed the record and its lines, and what they changed. See
+   [See Who Changed a Record](record-history.md).
+6. **?** opens help for the screen.
+
+Around the rest of the app:
+
 - The menu is grouped by stage: **Inbound**, **Processing**, **Outbound**,
   **Inventory**, **Documentation** and **Lists**, with **Reports** and **Admin** at
   the bottom.
+- The menu's **Recent** lists the last 15 records you opened, newest first. It
+  follows you to other devices.
+
+  ![[web-menu-recent.png|220]]
+
 - **Search everything**, in the header, finds any record you can open by its
   number, name or reference: bookings, cargo, scale tickets, agreements, bills,
   parties, items, SKUs, work orders and carrier contracts. It also finds the queues
   you can see by name, and opens one on its section's Queues page. It starts after
   3 characters and lists each match's type and description. Choose one to open it.
-  It is the web app's version of ShipperXL Desktop's F3 search.
+  It is the web app's version of ShipperXL Desktop's F3 search. Press **Ctrl+K**
+  (**Command+K** on a Mac) to go to it from anywhere on a screen, even while typing
+  in a field. The shortcut does nothing while a dialog or menu is open.
+
+  ![[web-search-results.png|600]]
+
 - The **Dashboard** has a card for each menu section you can use (Inbound,
   Processing, Outbound and Documentation). Each card has a bar for each of the
   section's lists, such as Queues, Work Orders, Purchase Orders or Bookings, split
@@ -64,7 +92,26 @@ Read [How Shipper Works](how-shipper-works.md) for how these records connect.
   Queues page, and **Overdue** is part of **Queued now**. The chart above the bars
   covers the last 30 days (bookings also the next 30), and the buttons beside it
   switch between the section's charts.
+
+  ![[web-dashboard.png|500]]
+
 - A list's search box sits at the right of its filters.
+- **+ Filter** narrows a list by any of its columns, including hidden ones. Choose a
+  field and a value, then **Apply**.
+
+  ![[web-filter-chips.png|700]]
+
+  - Each filter shows as a chip. Click a chip to change it, or its **×** to remove it.
+    A row must match every filter, as well as the search and the list's own buttons,
+    such as **Open**. On a phone, they are all behind the **Filters** button.
+  - The foot of the list says how many records it shows and which filters are on.
+  - Most lists load a limited number of records, often 250, and filters cover only
+    those. The list warns you when there may be more: use the search, dates or other
+    buttons to reach the rest. Items, Assets, Inspections and Carrier Contracts
+    filter up to 2,000 records.
+  - **Excel** exports every record loaded, not only the filtered ones, with the
+    hidden columns too.
+  - Queues and Create Bills don't have **+ Filter**.
 - A new tab or window, such as one a report opens, stays signed in when only one
   session is open in your other tabs. With two or more open (signed in to two
   databases, say), a link you open in a new tab (Ctrl+click, middle-click or
@@ -73,48 +120,57 @@ Read [How Shipper Works](how-shipper-works.md) for how these records connect.
   off signs out the other tabs on that session too.
 - Lookups start searching after you type a few characters. If nothing matches and
   you can add records of that kind, the lookup offers to create one.
-- Grids remember their filters and search text until you close the browser tab.
+- Grids remember their filters and search text until you close the browser tab or
+  log off.
 - A list fills the window and shows as many rows a page as fit, so only the grid
-  scrolls. **Rows per page** at its foot changes that.
+  scrolls. It fits them again when you resize the window. Choose a number in **Rows
+  per page** at its foot and the list keeps that number until you close the browser
+  tab or log off. Choose the number that fits to follow the window again.
 - Lists of things that can be retired (items, SKUs, assets, companies, contacts,
   admin lists) show **Active**, **Inactive** or **All**.
-- Every list can show **Created**, **Created By**, **Modified** and **Modified By**:
-  turn them on from a column header's menu (**Manage columns**).
-- Each grid remembers the columns you show and hide. Turn a column on or off from a
-  column header's menu (**Manage columns** or **Hide column**) and that grid opens
-  the same way every time, on every record and in every browser tab, until you
-  change it again. Each grid keeps its own choice: hiding a column on the Bookings
+- **Manage columns**, the button at the right end of every grid's header, lists the
+  grid's columns. Tick one to show it, or clear it to hide it. Many grids have more
+  columns than they show at first, and every list can show **Created**, **Created
+  By**, **Modified** and **Modified By**. A column header's menu also has **Manage
+  columns** and **Hide column**.
+
+  ![[web-manage-columns.png|450]]
+
+- Each grid remembers the columns you show and hide, and opens the same way every
+  time, on every record and in every browser tab, until you change it again. Each grid keeps its own choice: hiding a column on the Bookings
   list doesn't hide it on a booking's tabs or on another list.
   - The choice is saved in this browser on this computer, not with your account.
     It lasts after you log off, close the browser or restart the computer, and ends
-    only when you clear the browser's data for the site. A private window forgets
+    when you use **Reset User Settings** or clear the browser's data for the site. A private window forgets
     it when it closes. Another browser or computer has its own choices.
   - It isn't kept per database or per user. Sign in to another database, or as
     someone else, in the same browser on the same computer, and its grids open with
     the columns chosen here. A column that grid doesn't have is ignored.
   - Only the columns you changed are remembered. A column you never touched
     follows Shipper, so a column added or shown in a later version appears the way
-    that version shows it. To go back to a grid's usual columns, show and hide them
-    until they match.
+    that version shows it. To go back to the usual columns in every grid, use **Reset
+    User Settings**. For one grid, show and hide its columns until they match.
+- **Reset User Settings** puts every screen back to its original look. Click your
+  email address at the top right, then **Reset User Settings...**.
+
+  ![[web-reset-settings-menu.png|320]]
+
+  - It resets your columns, theme, menu and help panel, on all of your devices and in
+    every database, and clears the filters and searches in that browser tab. Your
+    data and your **Recent** list are kept.
+  - It asks first, because it can't be undone. Your other devices are reset the next
+    time you open or return to Shipper on them.
 - A record's tabs end with **Documentation**, **Notes**, **Related** and
   **Attachments**, where it has them.
-- **Recent**, at the foot of the menu, lists the last 15 records you opened, newest
-  first. It follows you to other devices.
 - The browser tab names the record or screen that is open, such as *Booking
   279447253*, so the browser's history lists the records you worked on.
 - When a record can't be changed, its **Save** row says why, such as **Posted -
   read only**.
-- A record page shows **Unsaved changes** while you have edits. Leaving the page,
-  refreshing or signing out asks first.
-- The **?** button on each screen opens help for that screen.
 - **Pictures are public.** JPG and PNG attachments are stored where anyone with
   their link can see them, so documents and reports can show them. Other files are
   private.
 - In ShipperXL Desktop, lists that rarely change (such as categories, commodities
   and container types) are cached. After changing one, press **F9** to reload it.
-- **History**, at the far right of a record's **Save** row, shows who changed the
-  record and its lines, and what they changed. See
-  [See Who Changed a Record](record-history.md).
 
 ## Notes
 

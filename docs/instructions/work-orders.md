@@ -40,6 +40,9 @@ the cargo's **Work Orders** tab. For a walk through a purchase and a sale, see
 ## Plan the week with the scheduler
 
 1. Go to **Processing > Work Order Scheduler**.
+
+   ![[work-order-scheduler.png]]
+
 2. Set the days, then narrow it to a work zone, work center or movement type.
 3. Drag work orders into the right day and order. You can also use the buttons:
    up and down, top or bottom of the day, previous or next day, or **Move to
@@ -48,7 +51,8 @@ the cargo's **Work Orders** tab. For a walk through a purchase and a sale, see
    **Clone**. Then use **Spread** to put the copies a few per day.
 5. Click **Save**. Nothing changes until you save.
 6. To change the worker, work center, cost or other details on several work
-   orders at once, select them and click **Edit N Selected**. See
+   orders at once, select them and click **Bulk Edit**, which then
+   reads **Edit 3 Selected**, for example. See
    [Bulk Edit](../context/W004.md?id=bulk-edit).
 7. Share the plan with the **Work Order Schedule** report.
 

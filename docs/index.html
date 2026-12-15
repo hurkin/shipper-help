@@ -66,6 +66,8 @@
       font-weight: 700;
     }
     .markdown-section .web-cta-more { font-size: .9em; color: #616161; }
+    /* Markdown tables need a header row: hide one left blank */
+    .markdown-section thead:not(:has(th:not(:empty))) { display: none; }
     /* ShipperXL Desktop: the note under a web app link (see the plugin below) */
     .markdown-section .desktop-link-note { display: block; font-size: .9em; color: #616161; }
   </style>

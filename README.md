@@ -20,6 +20,8 @@ Site: https://hurkin.github.io/shipper-help/
 - `docs/assets/`: shared images. Embed one with Obsidian's `![[mobile-menu.png]]`
   (optionally `![[mobile-menu.png|alt text]]` or `![[mobile-menu.png|400]]` for width);
   a plugin in `docs/index.html` turns it into an image from `docs/assets/`.
+- Pictures of the web app (`web-*`, `booking-*`, `awo-*` and others) are taken by a script
+  with made-up data. Rerun it when a screen changes: see `scripts/screenshots/README.md`.
 - Screenshots still to be captured are marked `Screenshot placeholder` with the
   file name to save them as (`grep -rn "Screenshot placeholder" docs`).
 

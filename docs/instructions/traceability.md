@@ -19,4 +19,6 @@ To follow a SKU, open it in **Lists > SKUs** and look at its **Ledger** tab, or 
 its row in **Inventory > Balance**. The ledger page you reach from Balance can also
 show one tag's history: scan or type the tag there.
 
+![[sku-ledger.png]]
+
 See also: [Inventory Basics](inventory-basics.md).

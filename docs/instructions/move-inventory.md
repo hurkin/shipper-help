@@ -12,7 +12,7 @@ Use **Inventory > Move** to move inventory from where it is to a new location.
    for now.
 4. Click **Move**.
 
-![[move-inventory.png|300]]
+![[move-inventory.png|700]]
 
 ## Good to know
 

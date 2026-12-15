@@ -18,10 +18,16 @@ the tasks of the orders whose lines are on them.
 
 1. Go to **Documentation > Booking Documents** and click the booking. It opens on
    its **Tasks** tab, showing what's needed.
+
+   ![[booking-tasks.png]]
+
 2. Go to **Documents** and click **Add Document**. Choose the document type.
 3. The document number fills in with the booking number.
 4. Click **Fill Fields**. Shipper gathers what it can from the booking and fills
    the fields.
+
+   ![[booking-document.png|600]]
+
 5. Complete anything left blank and click **Save**.
 6. Print the document from **Reports**. Close the report to come back to the
    document.

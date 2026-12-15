@@ -13,6 +13,8 @@ record and its parts: who made it, when, and each field's old and new value.
 
 ## What it shows
 
+![[record-history.png|600]]
+
 - **Created** says who created the record and when. **Last changed** is the newest
   change to the record *or any of its parts*, such as a booking's sea details or an
   order's lines.

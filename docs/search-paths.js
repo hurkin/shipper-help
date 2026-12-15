@@ -180,7 +180,6 @@ window.SEARCH_PATHS = [
   '/instructions/getting-started',
   '/instructions/record-history',
   '/instructions/sales-orders',
-  '/instructions/quick-sale',
   '/instructions/bookings',
   '/instructions/purchase-contracts',
   '/instructions/work-orders',
@@ -228,6 +227,7 @@ window.SEARCH_PATHS = [
   '/instructions/label-printer',
   '/instructions/test-versions',
   '/instructions/billing',
+  '/release-notes/2026.4g',
   '/release-notes/2026.4f',
   '/release-notes/2026.4e',
   '/release-notes/2026.4d',
@@ -241,4 +241,4 @@ window.SEARCH_PATHS = [
   '/release-notes/2026.1',
   '/release-notes/archive'
 ];
-window.SEARCH_VERSION = '51aa91140624';
+window.SEARCH_VERSION = '9357e191ddae';

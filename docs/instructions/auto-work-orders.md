@@ -81,7 +81,7 @@ on that cargo.
    ![[awo-sales-create.png|500]]
 
 3. **Put the work order on the container.** Open the work order and choose the
-   container in **Cargo**. The **Shipment** is the cargo's booking. Saving moves
+   container in **Cargo**. The **Booking** becomes the cargo's. Saving moves
    the work order's line onto the cargo.
 
    ![[awo-sales-work-order-cargo.png]]
