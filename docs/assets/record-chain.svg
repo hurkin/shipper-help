@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>How the records connect, from agreement to accounting</title>
+  <style>
+    .band { fill: #f5f7fa; stroke: #d8dfe8; stroke-width: 1.5; }
+    .box { fill: #fff; stroke: #b8c4d2; stroke-width: 1.5; }
+    .inv { fill: #d8f3e5; stroke: #42b983; stroke-width: 1.8; }
+    .wo { fill: #fff6df; stroke: #ddbb66; stroke-width: 1.8; }
+    .acct { fill: #ffcf5c; stroke: #e8ac1e; stroke-width: 1.8; }
+    .h { font-size: 19px; font-weight: 700; fill: #1f2d3d; }
+    .t { font-size: 16px; font-weight: 700; fill: #1f2d3d; }
+    .s { font-size: 14.5px; fill: #5a6775; }
+    .l { font-size: 14px; font-weight: 600; fill: #24805b; }
+    .a { stroke: #2fa374; stroke-width: 2.5; fill: none; }
+    .n { fill: #2fa374; }
+    .nt { font-size: 14px; font-weight: 700; fill: #fff; text-anchor: middle; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2fa374"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="570" fill="#fff"/>
+
+  <!-- Bands -->
+  <rect class="band" x="10" y="10" width="980" height="130" rx="12"/>
+  <rect class="band" x="10" y="180" width="980" height="210" rx="12"/>
+  <rect class="band" x="10" y="430" width="980" height="130" rx="12"/>
+  <text class="h" x="30" y="81">Plan</text>
+  <text class="h" x="30" y="291">Do</text>
+  <text class="h" x="30" y="501">Settle</text>
+
+  <!-- Plan -->
+  <rect class="box" x="120" y="35" width="220" height="80" rx="10"/>
+  <text class="t" x="140" y="70">Purchase agreement</text>
+  <text class="s" x="140" y="94">what you will buy</text>
+  <rect class="box" x="430" y="35" width="210" height="80" rx="10"/>
+  <text class="t" x="450" y="70">Sales agreement</text>
+  <text class="s" x="450" y="94">what you will sell</text>
+  <rect class="box" x="730" y="35" width="210" height="80" rx="10"/>
+  <text class="t" x="750" y="70">Booking</text>
+  <text class="s" x="750" y="94">vessel, ports and dates</text>
+
+  <!-- Do -->
+  <rect class="box" x="120" y="205" width="220" height="80" rx="10"/>
+  <text class="t" x="140" y="240">Inbound cargo</text>
+  <text class="s" x="140" y="264">a truck with its weights</text>
+  <rect class="inv" x="430" y="205" width="210" height="80" rx="10"/>
+  <text class="t" x="450" y="240">Inventory</text>
+  <text class="s" x="450" y="264">by SKU and location</text>
+  <rect class="box" x="730" y="205" width="210" height="80" rx="10"/>
+  <text class="t" x="750" y="240">Outbound cargo</text>
+  <text class="s" x="750" y="264">a container or truck</text>
+  <rect class="wo" x="120" y="310" width="820" height="60" rx="10"/>
+  <text class="t" x="140" y="346">Work orders</text>
+  <text class="s" x="255" y="346">haul, press, load, inspect: each job sits on a cargo, or on a booking until there is a cargo</text>
+
+  <!-- Settle -->
+  <rect class="box" x="120" y="455" width="220" height="80" rx="10"/>
+  <text class="t" x="140" y="490">Bill</text>
+  <text class="s" x="140" y="514">what you owe</text>
+  <rect class="acct" x="430" y="455" width="210" height="80" rx="10"/>
+  <text class="t" x="450" y="490">Accounting</text>
+  <text class="s" x="450" y="514" style="fill:#1f2d3d">completed, then posted</text>
+  <rect class="box" x="730" y="455" width="210" height="80" rx="10"/>
+  <text class="t" x="750" y="490">Invoice</text>
+  <text class="s" x="750" y="514">what you are owed</text>
+
+  <!-- Arrows -->
+  <path class="a" d="M640,75 H724" marker-end="url(#arrow)"/>
+  <text class="l" x="683" y="66" text-anchor="middle">assigned</text>
+  <path class="a" d="M230,115 V199" marker-end="url(#arrow)"/>
+  <text class="l" x="242" y="165">fulfilled by</text>
+  <path class="a" d="M835,115 V199" marker-end="url(#arrow)"/>
+  <text class="l" x="823" y="165" text-anchor="end">travels in</text>
+  <path class="a" d="M340,245 H424" marker-end="url(#arrow)"/>
+  <text class="l" x="383" y="236" text-anchor="middle">received</text>
+  <path class="a" d="M640,245 H724" marker-end="url(#arrow)"/>
+  <text class="l" x="683" y="236" text-anchor="middle">shipped</text>
+  <path class="a" d="M230,370 V449" marker-end="url(#arrow)"/>
+  <text class="l" x="242" y="415">billed from work or fulfillment</text>
+  <path class="a" d="M940,75 H965 V495 H946" marker-end="url(#arrow)"/>
+  <text class="l" x="953" y="415" text-anchor="end">invoiced from the booking or sales order</text>
+  <path class="a" d="M340,495 H424" marker-end="url(#arrow)"/>
+  <path class="a" d="M730,495 H646" marker-end="url(#arrow)"/>
+
+  <!-- Numbers, matching the headings on the page -->
+  <g class="n"><circle cx="120" cy="35" r="13"/><circle cx="430" cy="35" r="13"/><circle cx="730" cy="35" r="13"/><circle cx="120" cy="205" r="13"/><circle cx="730" cy="205" r="13"/><circle cx="120" cy="310" r="13"/><circle cx="430" cy="205" r="13"/><circle cx="120" cy="455" r="13"/><circle cx="730" cy="455" r="13"/><circle cx="430" cy="455" r="13"/></g>
+  <g class="nt"><text x="120" y="40">1</text><text x="430" y="40">1</text><text x="730" y="40">2</text><text x="120" y="210">3</text><text x="730" y="210">3</text><text x="120" y="315">4</text><text x="430" y="210">5</text><text x="120" y="460">6</text><text x="730" y="460">6</text><text x="430" y="460">7</text></g>
+</svg>
