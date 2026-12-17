@@ -155,11 +155,11 @@ Around the rest of the app:
 
   ![[web-reset-settings-menu.png|320]]
 
-  - It resets your columns, theme, menu and help panel, on all of your devices and in
-    every database, and clears the filters and searches in that browser tab. Your
-    data and your **Recent** list are kept.
-  - It asks first, because it can't be undone. Your other devices are reset the next
-    time you open or return to Shipper on them.
+  - It resets your theme, menu and help panel, clears the saved grid columns in this
+    browser (and tells your other devices' browsers to clear theirs the next time you
+    open or return to Shipper on them), and clears the filters and searches in that
+    browser tab. Your data and your **Recent** list are kept.
+  - It asks first, because it can't be undone.
 - A record's tabs end with **Documentation**, **Notes**, **Related** and
   **Attachments**, where it has them.
 - The browser tab names the record or screen that is open, such as *Booking

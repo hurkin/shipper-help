@@ -4,21 +4,103 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ShipperXL</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css" integrity="sha384-jCK82M2ExfkqAO/MYBKMjP1qC4AvZ4/Duf2gVWOy3RPn26uz+KW5I+9S39za1Fqv" crossorigin="anonymous">
   <style>
     /* No sidebar when framed (shipper-ui's help panel) or asked with ?sidebar=0 */
     body.no-sidebar .sidebar,
     body.no-sidebar .sidebar-toggle { display: none; }
     body.no-sidebar .content { left: 0; transform: none; }
 
-    /* Home page: the web app call-out, above the fold */
+    /* Sidebar search (prebuilt index via search.js) */
+    .search {
+      margin-bottom: 12px;
+      padding: 6px;
+      border-bottom: 1px solid #eee;
+    }
+    .search .input-wrap {
+      display: flex;
+      align-items: center;
+    }
+    .search input {
+      outline: none;
+      border: none;
+      width: 100%;
+      padding: 0 7px;
+      line-height: 36px;
+      font-size: 14px;
+      color: #34495e;
+      background: transparent;
+      -webkit-appearance: none;
+    }
+    .search input::-webkit-search-decoration,
+    .search input::-webkit-search-cancel-button { display: none; }
+    .search .clear-button {
+      display: none;
+      width: 36px;
+      text-align: right;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .search .clear-button.show { display: block; }
+    .search .results-panel { display: none; }
+    .search .results-panel.show {
+      display: block;
+      max-height: 60vh;
+      overflow-y: auto;
+      padding: 4px 6px 8px;
+    }
+    .search .matching-post {
+      border-bottom: 1px solid #eee;
+      padding: 8px 0;
+    }
+    .search .matching-post:last-child { border-bottom: 0; }
+    .search .matching-post a {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    .search .matching-post h2 {
+      font-size: 1em;
+      margin: 0 0 2px;
+      color: #2c3e50;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .search .matching-post a:hover h2 { color: var(--theme-color, #42b983); }
+    .search .search-meta {
+      font-size: .78em;
+      color: #7f8c8d;
+      margin-bottom: 3px;
+    }
+    .search .matching-post p {
+      font-size: .85em;
+      margin: 0;
+      color: #505d6b;
+      line-height: 1.4;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .search .search-keyword {
+      font-style: normal;
+      font-weight: 700;
+      color: var(--theme-color, #42b983);
+    }
+    .search p.empty {
+      font-size: .85em;
+      color: #7f8c8d;
+      margin: 6px 0;
+    }
+
+    /* Home page: show the web app call-out only in ShipperXL Desktop (WebView2) */
     .markdown-section .web-cta {
+      display: none;
       margin: 1.2em 0 2em;
       padding: 1.6em 1.8em;
       border: 2px solid var(--theme-color, #42b983);
       border-radius: 10px;
       background: linear-gradient(135deg, rgba(66,185,131,.12), rgba(66,185,131,.02));
     }
+    body.desktop-app .markdown-section .web-cta { display: block; }
     .markdown-section .web-cta p { margin: .4em 0; }
     .markdown-section .web-cta-badge {
       display: inline-block;
@@ -74,18 +156,18 @@
 </head>
 <body>
   <div id="app"></div>
-  <script src="search-paths.js"></script>
+  <script src="search-meta.js"></script>
+  <script src="search.js"></script>
   <script>
-    // Docsify search reuses its cached index until it expires, whatever pages
-    // were added since. Drop it whenever build-index.py's version changes, and
-    // the old un-namespaced index (built from one section's sidebar).
+    // Free legacy Docsify client-side search cache keys from returning browsers.
     try {
-      if (localStorage.getItem('shipper-help.search.version') !== window.SEARCH_VERSION) {
-        localStorage.removeItem('docsify.search.expires/shipper-help');
-        localStorage.setItem('shipper-help.search.version', window.SEARCH_VERSION);
-      }
-      localStorage.removeItem('docsify.search.index');
-      localStorage.removeItem('docsify.search.expires');
+      [
+        'docsify.search.index/shipper-help',
+        'docsify.search.expires/shipper-help',
+        'shipper-help.search.version',
+        'docsify.search.index',
+        'docsify.search.expires'
+      ].forEach(function (k) { localStorage.removeItem(k); });
     } catch (e) {}
   </script>
   <script>
@@ -93,12 +175,9 @@
     // as release-notes.md (a 404), and relative links and the section sidebar
     // resolve against the folder only with the slash. Add it before Docsify
     // routes, on load and on every hash change (this listener runs before
-    // Docsify's, and replaceState fires no second hashchange). The folders are
-    // the search paths ending in / (scripts/build-index.py).
+    // Docsify's, and replaceState fires no second hashchange).
     (function () {
-      var folders = (window.SEARCH_PATHS || []).filter(function (p) {
-        return p.length > 1 && p.charAt(p.length - 1) === '/';
-      });
+      var folders = window.SEARCH_FOLDERS || ['/instructions/', '/release-notes/', '/context/'];
       function addSlash() {
         var m = /^#(\/[^?]*?)(\?.*)?$/.exec(location.hash);
         if (m && folders.indexOf(m[1] + '/') >= 0) {
@@ -116,7 +195,96 @@
     var framed = (function () {
       try { return window.self !== window.top; } catch (e) { return true; }
     })();
-    var sidebarOff = framed || /[?&]sidebar=(0|false|hide)\b/i.test(location.search);
+    var sidebarOff = framed
+      || /[?&]sidebar=(0|false|hide)\b/i.test(location.search)
+      || /[?&]sidebar=(0|false|hide)\b/i.test(location.hash);
+
+    // ShipperXL Desktop hosts this site in WebView2 (window.chrome.webview).
+    // ?desktop=1 lets you preview the Desktop home banner in a regular browser.
+    var inWebView = !framed && !!(window.chrome && window.chrome.webview);
+    var showDesktopBanner = inWebView || (!framed && /[?&]desktop=(1|true)\b/i.test(location.search));
+
+    // Apply layout classes immediately so the sidebar never flashes in framed mode.
+    if (sidebarOff) document.body.classList.add('no-sidebar');
+    if (showDesktopBanner) document.body.classList.add('desktop-app');
+
+    var plugins = [
+      function (hook, vm) {
+        hook.beforeEach(function (content) {
+          var s = String((vm.route.query || {}).sidebar || '').toLowerCase();
+          if (s === '0' || s === 'false' || s === 'hide') sidebarOff = true;
+          document.body.classList.toggle('no-sidebar', sidebarOff);
+          return content;
+        });
+      },
+      // Obsidian image embeds: ![[mobile-menu.png]], ![[queue.png|Queue]] (alt
+      // text), ![[queue.png|400]] or ![[queue.png|400x300]] (size). A bare file
+      // name is in docs/assets/. Written as <img> so the path resolves against
+      // the site root whichever folder the page is in. Code blocks are skipped.
+      function (hook) {
+        function esc(s) {
+          return s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+        }
+        function embed(m, target, opt) {
+          var file = target.trim();
+          var src = file.indexOf('/') < 0 ? 'assets/' + file : file.replace(/^\.?\//, '');
+          var alt = file.replace(/^.*\//, '').replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ');
+          var size = '';
+          opt = (opt || '').trim();
+          var dims = /^(\d+)(?:x(\d+))?$/.exec(opt);
+          if (dims) {
+            size = ' width="' + dims[1] + '"' + (dims[2] ? ' height="' + dims[2] + '"' : '');
+          } else if (opt) {
+            alt = opt;
+          }
+          return '<img src="' + esc(encodeURI(src)) + '" alt="' + esc(alt) + '"' + size + ' loading="lazy">';
+        }
+        hook.beforeEach(function (content) {
+          return content.split(/(^```[\s\S]*?^```|`[^`\n]*`)/m).map(function (part, i) {
+            return i % 2 ? part : part.replace(/!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g, embed);
+          }).join('');
+        });
+      },
+      // ShipperXL Desktop shows this site in WebView2 (window.chrome.webview),
+      // where a link to the web app opens another WebView2 window, not the
+      // user's browser. A page can't open the default browser, so there a link
+      // to app.shipperxl.com asks Windows to open it in Microsoft Edge (the
+      // microsoft-edge: scheme; WebView2 asks the user first) and copies the
+      // address for any other browser. Framed pages are already in the web app.
+      function (hook) {
+        if (!inWebView) return;
+        function note(a, copied) {
+          var n = a.nextElementSibling;
+          if (!n || !n.classList.contains('desktop-link-note')) {
+            n = document.createElement('span');
+            n.className = 'desktop-link-note';
+            a.parentNode.insertBefore(n, a.nextSibling);
+          }
+          n.textContent = copied
+            ? ' Opening in Microsoft Edge. The address is copied too: paste it into any other browser.'
+            : ' Opening in Microsoft Edge. For another browser, copy this address: ' + a.href;
+        }
+        hook.doneEach(function () {
+          var links = document.querySelectorAll('.markdown-section a[href^="https://app.shipperxl.com"]');
+          Array.prototype.forEach.call(links, function (a) {
+            a.removeAttribute('target');
+            a.addEventListener('click', function (e) {
+              e.preventDefault();
+              var url = a.href;
+              var copy = navigator.clipboard && navigator.clipboard.writeText
+                ? navigator.clipboard.writeText(url).then(function () { return true; }, function () { return false; })
+                : Promise.resolve(false);
+              copy.then(function (copied) { note(a, copied); });
+              location.href = 'microsoft-edge:' + url;
+            });
+          });
+        });
+      }
+    ];
+
+    if (!sidebarOff && window.shipperSearchPlugin) {
+      plugins.push(window.shipperSearchPlugin);
+    }
 
     window.$docsify = {
       name: 'ShipperXL',
@@ -125,92 +293,11 @@
       subMaxLevel: 3,
       auto2top: true,
       relativePath: true,
-      // Every page, not just the sidebar on screen (scripts/build-index.py).
-      // An hour's cache picks up edits made without rerunning the script.
-      search: {
-        paths: window.SEARCH_PATHS || 'auto',
-        namespace: 'shipper-help',
-        maxAge: 3600000
-      },
-      plugins: [
-        function (hook, vm) {
-          hook.beforeEach(function (content) {
-            var s = String((vm.route.query || {}).sidebar || '').toLowerCase();
-            if (s === '0' || s === 'false' || s === 'hide') sidebarOff = true;
-            document.body.classList.toggle('no-sidebar', sidebarOff);
-            return content;
-          });
-        },
-        // Obsidian image embeds: ![[mobile-menu.png]], ![[queue.png|Queue]] (alt
-        // text), ![[queue.png|400]] or ![[queue.png|400x300]] (size). A bare file
-        // name is in docs/assets/. Written as <img> so the path resolves against
-        // the site root whichever folder the page is in. Code blocks are skipped.
-        function (hook) {
-          function esc(s) {
-            return s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-          }
-          function embed(m, target, opt) {
-            var file = target.trim();
-            var src = file.indexOf('/') < 0 ? 'assets/' + file : file.replace(/^\.?\//, '');
-            var alt = file.replace(/^.*\//, '').replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ');
-            var size = '';
-            opt = (opt || '').trim();
-            var dims = /^(\d+)(?:x(\d+))?$/.exec(opt);
-            if (dims) {
-              size = ' width="' + dims[1] + '"' + (dims[2] ? ' height="' + dims[2] + '"' : '');
-            } else if (opt) {
-              alt = opt;
-            }
-            return '<img src="' + esc(encodeURI(src)) + '" alt="' + esc(alt) + '"' + size + '>';
-          }
-          hook.beforeEach(function (content) {
-            return content.split(/(^```[\s\S]*?^```|`[^`\n]*`)/m).map(function (part, i) {
-              return i % 2 ? part : part.replace(/!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g, embed);
-            }).join('');
-          });
-        },
-        // ShipperXL Desktop shows this site in WebView2 (window.chrome.webview),
-        // where a link to the web app opens another WebView2 window, not the
-        // user's browser. A page can't open the default browser, so there a link
-        // to app.shipperxl.com asks Windows to open it in Microsoft Edge (the
-        // microsoft-edge: scheme; WebView2 asks the user first) and copies the
-        // address for any other browser. Framed pages are already in the web app.
-        function (hook) {
-          var desktop = !framed && !!(window.chrome && window.chrome.webview);
-          if (!desktop) return;
-          function note(a, copied) {
-            var n = a.nextElementSibling;
-            if (!n || !n.classList.contains('desktop-link-note')) {
-              n = document.createElement('span');
-              n.className = 'desktop-link-note';
-              a.parentNode.insertBefore(n, a.nextSibling);
-            }
-            n.textContent = copied
-              ? ' Opening in Microsoft Edge. The address is copied too: paste it into any other browser.'
-              : ' Opening in Microsoft Edge. For another browser, copy this address: ' + a.href;
-          }
-          hook.doneEach(function () {
-            var links = document.querySelectorAll('.markdown-section a[href^="https://app.shipperxl.com"]');
-            Array.prototype.forEach.call(links, function (a) {
-              a.removeAttribute('target');
-              a.addEventListener('click', function (e) {
-                e.preventDefault();
-                var url = a.href;
-                var copy = navigator.clipboard && navigator.clipboard.writeText
-                  ? navigator.clipboard.writeText(url).then(function () { return true; }, function () { return false; })
-                  : Promise.resolve(false);
-                copy.then(function (copied) { note(a, copied); });
-                location.href = 'microsoft-edge:' + url;
-              });
-            });
-          });
-        }
-      ]
+      plugins: plugins
     };
   </script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js" integrity="sha384-KaHhgnx/OTLoJ4J33SSJsF4x1pk4I7q3s5ZOfIDHJYl6IG7Oyn2vNDsHiWJe46fD" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/plugins/zoom-image.min.js" integrity="sha384-fYBaBAsdPMjWt1AuA+txMoztHnl+zLgObSvwddIabbfUp+36gf/vNOKx88f37zix" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2.1.1/dist/docsify-copy-code.min.js" integrity="sha384-t4d9b4/0dEBkoJ5e77XEPBrqJ790jbFQFmEaTbBqIlTDeGosM1AbZvC1NQwqTg+5" crossorigin="anonymous"></script>
 </body>
 </html>

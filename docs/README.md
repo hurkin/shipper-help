@@ -1,7 +1,7 @@
 # ShipperXL Help
 
 <div class="web-cta">
-  <div class="web-cta-badge">New &middot; Beta through December 31</div>
+  <div class="web-cta-badge">New &middot; Web App</div>
   <p class="web-cta-title">ShipperXL is now in your browser</p>
   <p class="web-cta-text">Nothing to install. It works on your live database, right alongside ShipperXL Desktop, so you can try it on real work today.</p>
   <a class="web-cta-button" href="https://app.shipperxl.com" target="_blank" rel="noopener">Open app.shipperxl.com &rarr;</a>
