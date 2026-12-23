@@ -16,6 +16,10 @@ reliable. See [Hardware and Supplies](hardware.md).
 
 ![[mobile-login.png|300]]
 
+If the app says your sign-in needs approval, open the link we emailed you, choose
+**Approve**, then sign in again in the app. See
+[Signing In and Passwords](signing-in.md).
+
 ## Good to know
 
 - You need a ShipperXL account. See [User Accounts](user-accounts.md). You also need permission to use the app's features. Your

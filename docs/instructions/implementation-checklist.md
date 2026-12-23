@@ -6,11 +6,11 @@ There is a lot to set up when you start with ShipperXL. Work through this list.
    kiosk and so on.
 2. If you are setting up a [kiosk](install-kiosk.md), email
    support@shipperxl.com for advice on camera and scale integration.
-3. Read [Set Up a New Database](new-database.md) for what to configure first.
+3. [Create your database](new-database.md), and see what to configure first.
 4. Set up [user accounts](user-accounts.md) and roles. Give more access at the
    start, then restrict and refine it as you need to.
-5. Install [ShipperXL Desktop](install-desktop.md) and
-   [ShipperXL Mobile](install-mobile.md) for your users.
+5. Have your users sign in to the [web app](https://app.shipperxl.com), with nothing to
+   install, and install [ShipperXL Mobile](install-mobile.md) for inventory and field work.
 6. Set up [email](email-attachments.md), and your
    [accounting integration](accounting-integration.md).
 7. Email support@shipperxl.com to make a training plan. We suggest one or two

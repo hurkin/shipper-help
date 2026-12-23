@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "description": "Takes the help site's web app screenshots, with made-up data",
-  "scripts": { "shots": "node capture.mjs" },
+  "scripts": { "shots": "node capture.mjs", "signin": "node signin.mjs" },
   "dependencies": { "playwright-core": "^1.66.0" }
 }

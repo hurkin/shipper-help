@@ -27,28 +27,26 @@ Only an owner of the database can create an API key. If you aren't one, send thi
 to an owner, or email [support@shipperxl.com](mailto:support@shipperxl.com).
 
 1. Sign in to the **[Hurkin Console](https://secure.hurkin.com/haal/)**.
-2. Under **My Databases**, click your database. A database you own is marked **Owner**.
+2. Under **My Databases**, click **Manage** on your database. One you own is marked
+   **Owner**. If it is your only database, its page opens by itself.
 
-   ![[ai-console-dashboard.svg|600]]
-3. Open the **Licenses** tab (1) and click **Add License** (2).
+   ![[console-dashboard.png|700]]
+3. Open the **Licenses** tab and click **Add API Key**.
 
-   ![[ai-console-licenses.svg|600]]
-4. Fill in the license:
+   ![[console-licenses.png|700]]
+4. Fill in the key:
 
-   ![[ai-console-add-license.svg|600]]
+   ![[console-add-api-key.png|600]]
 
-   1. **License Type:** choose **API Key**.
-   2. **Reference Number:** a name that tells you later what the key is for, such as
-      *Claude, Jane*.
-   3. **User:** the person the key signs in as. You can choose yourself or anyone with a
+   1. **User:** the person the key signs in as. You can choose yourself or anyone with a
       role in this database. Each user can have one API key per database.
-   4. **Expires:** optional. Leave it empty for a key that doesn't expire, or set a date
+   2. **Expires:** optional. Leave it empty for a key that doesn't expire, or set a date
       to have it stop on its own. **Start** is optional too.
-   5. **Limit to roles (optional):** leave them all unchecked and the key has everything
+   3. **Limit to roles (optional):** leave them all unchecked and the key has everything
       its user has. Check one or more roles to give the key only what those roles
       allow. It never gets more than its user has.
-   6. Click **Save**.
-5. The key is in the **License Key** column of the new row (3). Copy it and give it to
+   4. Click **Save**.
+5. The key is in the **License Key** column of the new row. Click the row to see it whole. Copy it and give it to
    the user privately, for example in person or through a password manager. Don't send
    it in a chat or an email that others can read.
 

@@ -10,12 +10,30 @@ roles you give them.
    [Companies and Contacts](../context/G008.md) (see *Which company* below) and
    uses **Add contact** to add the user as a **contact** (a person, not a company),
    with the email address they will sign in with.
-2. Then set up their account:
-   - **[Create User Account](https://secure.hurkin.com/haal/signup)** if the person
-     has no account yet. They create a password (within 30 minutes), and you are
-     then emailed a link to grant them roles in your database.
-   - **[Manage User Account](https://secure.hurkin.com/haal/request-access)** if the
-     account already exists. Grant them roles in your database.
+2. An owner of the database then gives them access to it:
+   1. In ShipperXL, click your email address at the top right, then **Manage Users &
+      Subscription...**. Or sign in to the [Hurkin Console](https://secure.hurkin.com/haal/)
+      and click **Manage** on the database.
+
+      ![[web-manage-users.png|300]]
+
+   2. On the **Users** tab, click **Add User**. Enter the same email address, tick their
+      roles and click **Add User**.
+
+      ![[console-add-user.png|450]]
+
+   3. If they have an account already, that's all. If not, the **Invite User** page
+      opens: enter their name and click **Send Invitation**.
+3. A new user opens the emailed link within 7 days and sets a password. Your database
+   then opens, signed in.
+
+To change someone's roles later, click them on the **Users** tab.
+
+Someone who asks for access with **Request access** on a sign-in page only sends us an
+email. It doesn't give them access: an owner still adds them as above.
+
+For approving sign-ins, locked accounts and passwords, see
+[Signing In and Passwords](signing-in.md).
 
 ## Which company
 
@@ -36,8 +54,8 @@ See [Your own company](../context/G008.md?id=your-own-company).
 
 An owner unticks **Active** on the user's contact. With no active contact for their
 sign-in email, they no longer see your company's records, even if the HAAL account
-still has roles. To stop them signing in at all, remove their roles in your
-database as well.
+still has roles. To stop them signing in to your database at all, remove them on its
+**Users** tab in the Hurkin Console as well.
 
 Give each person **one active contact** with their sign-in email. If their email is
 on more than one, the dashboard warns them and links each contact so the extras can
@@ -85,6 +103,7 @@ the booking's shipper, its forwarder, or your own company.
 
 ## Related
 
+[Signing In and Passwords](signing-in.md) ·
 [Companies and Contacts](../context/G008.md) ·
 [Install ShipperXL Mobile](install-mobile.md) for mobile roles ·
 [Implementation Checklist](implementation-checklist.md)

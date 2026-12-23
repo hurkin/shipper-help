@@ -47,6 +47,9 @@ Read [How Shipper Works](how-shipper-works.md) for how these records connect.
 
 ## Getting around the web app
 
+Sign in at [app.shipperxl.com](https://app.shipperxl.com). If you are asked to approve
+the sign-in by email, or can't get in, see [Signing In and Passwords](signing-in.md).
+
 Every record opens on a page laid out like this one:
 
 ![[web-record-page.png]]

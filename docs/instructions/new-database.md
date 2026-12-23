@@ -1,5 +1,25 @@
 # Set Up a New Database
 
+## Create the database
+
+1. Sign in to the [Hurkin Console](https://secure.hurkin.com/haal/). If you have no
+   account yet, [sign up](https://secure.hurkin.com/haal/signup) and use the link we email
+   you to confirm your address first.
+2. Click **New Database**. If you have no database yet, this page opens by itself.
+3. Enter your company name and click **Create Database**.
+
+   ![[console-new-database.png|650]]
+
+It takes about a minute, with no wait for a review. ShipperXL then opens, signed in to
+your new database, and you are its owner. Add your team next: see
+[User Accounts](user-accounts.md).
+
+You can create up to 2 databases in 24 hours. If the page says it lost touch with the
+service, wait a couple of minutes and look at the **Dashboard** before trying again, as
+the database may have been made.
+
+## Start with your own data
+
 One way to start with your first database: send support@shipperxl.com a copy of all
 the documents for one booking. We will enter as much as we can, so you see your own
 data in the system.
