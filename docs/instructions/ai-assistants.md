@@ -12,14 +12,15 @@ ask in plain language:
 - *Run Booking Status for next week as Excel.*
 - *Scale tickets and net tons per day for the last 30 days, inbound vs outbound.*
 
-The assistant signs in with an **API key that acts as one ShipperXL user**. It sees
+The assistant works under an **API key that acts as one ShipperXL user**. It sees
 only what that user sees, and its changes show in each record's History under that
 user's name.
 
 Setting it up takes two steps:
 
 1. A **database owner** creates an API key for the user in the Hurkin Console.
-2. The user adds the ShipperXL MCP server, with that key, to their assistant.
+2. The user connects their assistant: ChatGPT and Claude by signing in to ShipperXL,
+   other apps with the key.
 
 ## 1. Create an API key (database owner)
 
@@ -46,7 +47,8 @@ to an owner, or email [support@shipperxl.com](mailto:support@shipperxl.com).
       its user has. Check one or more roles to give the key only what those roles
       allow. It never gets more than its user has.
    4. Click **Save**.
-5. The key is in the **License Key** column of the new row. Click the row to see it whole. Copy it and give it to
+5. If the user will connect ChatGPT or Claude by signing in, you're done: they don't need
+   to see the key. For other apps, the key is in the **License Key** column of the new row. Click the row to see it whole. Copy it and give it to
    the user privately, for example in person or through a password manager. Don't send
    it in a chat or an email that others can read.
 
@@ -57,7 +59,7 @@ if its user is an owner.
 ### Stop a key
 
 On the **Licenses** tab, click the key's row and untick **Active**, or delete the row.
-The assistant stops working within a few minutes. Do the same when the person leaves, or if the key
+The assistant stops working within a few minutes, ChatGPT and Claude included. Do the same when the person leaves, or if the key
 may have been seen by someone else; then add a new key if they still need one.
 
 ### What the user's account decides
@@ -69,38 +71,58 @@ through the assistant as on screen.
 
 ## 2. Connect your assistant (user)
 
-You need your API key from step 1. The server's address is:
+The server's address is:
 
 ```text
 https://api.shipperxl.com/mcp
 ```
 
-Send the key in an `api-key` header. The MCP server doesn't take a Bearer token, even
-though the rest of the Shipper API does. In the examples below, replace `YOUR_KEY` with
-your key.
+**ChatGPT** and **Claude** connect by signing in to ShipperXL, as below. You need an API
+key on the database (step 1), but you don't enter it anywhere. **Other apps** send the
+key in an `api-key` header: in their examples, replace `YOUR_KEY` with your key.
 
-**ChatGPT can't connect yet.** Use one of the apps below.
+### ChatGPT
+
+1. In ChatGPT's settings, turn on developer mode for apps (connectors), then create a
+   new app. What the menus are called, and whether your plan or workspace allows it,
+   depends on ChatGPT; on a workspace plan, an administrator may need to do this.
+2. Name it **ShipperXL**, enter the address above, and choose **OAuth** for
+   authentication. Leave any client ID and secret empty.
+3. Connect, then follow **Sign in and choose a database** below.
 
 ### Claude (claude.ai and Claude Desktop)
 
 1. In Claude, open **Settings > Connectors** and add a custom connector.
-2. Name it **ShipperXL** and enter the address above.
-3. Add your key as an `api-key` header.
+2. Name it **ShipperXL** and enter the address above. Leave the rest empty.
+3. Click **Connect**, then follow **Sign in and choose a database** below.
 
 A connector added on claude.ai is also in Claude Desktop and the Claude mobile apps. On a
 Team or Enterprise plan, an owner of your Claude organization may need to allow custom
-connectors first.
+connectors first. A connector you added earlier with an `api-key` header keeps working.
+
+### Sign in and choose a database
+
+1. ChatGPT or Claude opens the Hurkin Console. Sign in as you usually do: with Microsoft,
+   Google or your password.
+2. Choose the database. One you can't choose says why: you need an active API key on it,
+   and one that requires single sign-on needs you to sign in that way.
+3. Check that the page names the app you came from, and click **Allow**.
+
+You stay connected as long as you use it at least once every 90 days. You'll need to
+connect again if you change your password, or answer **This Wasn't Me** to a sign-in
+email. To use another database, disconnect and connect again.
 
 ### Claude Code
 
 In a terminal:
 
 ```sh
-claude mcp add --transport http --scope user shipperxl https://api.shipperxl.com/mcp --header "api-key: YOUR_KEY"
+claude mcp add --transport http --scope user shipperxl https://api.shipperxl.com/mcp
 ```
 
-`--scope user` makes ShipperXL available in every folder. Start Claude Code and type
-`/mcp` to check that **shipperxl** is connected.
+`--scope user` makes ShipperXL available in every folder. Start Claude Code, type `/mcp`,
+choose **shipperxl** and sign in. To use your key instead, add
+`--header "api-key: YOUR_KEY"` to the command.
 
 ### Codex
 
@@ -206,7 +228,7 @@ It can't:
 
 Ask it, and it says so; do these in the web app.
 
-A key can make 60 requests a minute and 30 saves an hour.
+A key, or an app you signed in to, can make 60 requests a minute and 30 saves an hour.
 
 ## Good to know
 
@@ -226,6 +248,11 @@ A key can make 60 requests a minute and 30 saves an hour.
 
 ## Troubleshooting
 
+- **You have no API key for this database** (when connecting ChatGPT or Claude): ask an
+  owner of the database to add one, as in step 1, then click **Check Again**.
+- **ChatGPT or Claude asks you to connect again:** the connection ended (see
+  [Sign in and choose a database](#sign-in-and-choose-a-database)), or the key was
+  made inactive or expired. Connect again; the page says if the key is the problem.
 - **401, or the key is refused:** the key is wrong, inactive or expired. Check the
   key's row on the **Licenses** tab.
 - **"/mcp takes an API Key license's key":** the key is a Device or Service key, which
