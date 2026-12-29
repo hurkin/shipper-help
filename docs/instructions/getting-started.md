@@ -123,6 +123,7 @@ Around the rest of the app:
   off signs out the other tabs on that session too.
 - Lookups start searching after you type a few characters. If nothing matches and
   you can add records of that kind, the lookup offers to create one.
+- Item lookups show the item number after the description, such as *Hay Press (PRESS)*.
 - Grids remember their filters and search text until you close the browser tab or
   log off.
 - A list fills the window and shows as many rows a page as fit, so only the grid

@@ -32,6 +32,16 @@ Shipper builds the invoice from what has been fulfilled and saves it straight aw
 - If the order line is priced per container, the quantity is 1. Otherwise it is the
   cargo's contents quantity, the work order's quantity, or the fulfilled quantity.
 - If the cargo has a scale ticket, its net weight goes in the secondary quantity.
+- When a cargo is fulfilled against more than one line, its net weight is split
+  among them, so together they add up to the cargo's weight:
+    - Each line gets its SKU's share of the units, counting the line's alternate SKUs.
+      If a line's SKU has no inventory on the cargo, the weight is split by the
+      quantity fulfilled.
+    - Lines on other orders count too, so two orders that share a cargo each get
+      their part.
+    - A service item, such as freight, gets the whole weight and takes nothing from
+      the products.
+    - A return's weight is negative.
 - The description is the item's short description plus the line's customer SKU.
   With **Contents Descriptions**, a cargo line uses the cargo's contents description
   instead.
