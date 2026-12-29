@@ -18,10 +18,10 @@ You need from accounting: the check number, amount, payee and date paid.
    **Reference 1** (the check number) and method *Check*.
 8. Save and close.
 
-Run **Agreement Summary** for the purchase contract to check the deposit shows. It
+Run **Agreement Statement** for the purchase contract to check the deposit shows. It
 lists two lines: the zero-amount bill and the check.
 
 If you picked the sales agreement by mistake: clear the agreement number, save and
 close, reopen the bill, and enter the number again.
 
-See also: [Bills](../context/IV03.md).
+See also: [Bills](../context/IV03.md) · [Agreement Statement](../context/R166.md).
