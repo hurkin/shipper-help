@@ -8,7 +8,11 @@ Site: https://support.shipperxl.com/
 ## Editing
 
 - `docs/instructions/`: guides. Add a page, then list it in `docs/instructions/_sidebar.md`.
-- `docs/release-notes/`: one file per release. List it in `docs/release-notes/_sidebar.md` and the table in `README.md`.
+- `docs/release-notes/`: one file per release, in two sections: `## ShipperXL` (shipper-ui, shipper-svc,
+  shipper-api, shipper-windows, shipper-reports and so on), then `## Hurkin Console` (haal-ui, haal-api).
+  List it in `docs/release-notes/_sidebar.md` and in the tables in `docs/release-notes/README.md`, which has one
+  for each section, linked with `?id=shipperxl` and `?id=hurkin-console`. A release without Console changes needs
+  no sections, and is only in the first table.
 - `docs/context/`: context-sensitive help, one file per SHP feature mnemonic (the
   screen's help button passes it). Its sidebar and overview page are generated, grouped
   into Screens, Mobile and Reports. `docs/context/A004.md` opens at

@@ -137,6 +137,18 @@ const shots = [
   { name: 'signin-approval-needed', session: APPROVAL, status: 401, take: shipperSignIn },
   { name: 'signin-locked', session: LOCKED, status: 429, take: shipperSignIn },
   { name: 'signin-network-paused', session: NETWORK, status: 429, take: shipperSignIn },
+  {
+    name: 'signin-sso', sso: true,
+    take: async ({ page, file }) => {
+      await page.goto(`${SHIPPER}/login`)
+      await page.getByLabel('Email').fill(EMAIL)
+      await page.getByRole('button', { name: 'Next' }).click()
+      await page.getByRole('button', { name: 'Sign In with SSO' }).waitFor()
+      await page.evaluate(() => document.activeElement.blur())
+      await page.waitForTimeout(400)
+      await page.locator('.MuiPaper-elevation3').screenshot({ path: file })
+    },
+  },
   { name: 'signin-approval-email', take: async ({ page, file }) => { await page.setContent(approvalEmail()); await page.locator('#mail').screenshot({ path: file }) } },
   { name: 'signin-approval-page', take: async ({ page, file }) => { await page.setContent(approvalPage()); const b = await page.locator('.container').boundingBox(); await page.screenshot({ path: file, clip: { x: b.x - 24, y: b.y - 24, width: b.width + 48, height: b.height + 48 } }) } },
   {
@@ -214,7 +226,7 @@ try {
       const send = (body, status = 200) => route.fulfill({ status, headers, contentType: 'application/json', body: JSON.stringify(body) })
       if (request.method() === 'OPTIONS') return route.fulfill({ status: 204, headers })
       if (url.port === '3918') return send(consoleApi.find(([p]) => p.test(url.pathname))?.[1] ?? [])
-      if (/\/user\/instances$/.test(url.pathname)) return send([{ InstanceMnemonic: 'SAMPLE', InstanceName: 'Sample Company', IsLastInstance: true }])
+      if (/\/user\/instances$/.test(url.pathname)) return send([{ InstanceMnemonic: 'SAMPLE', InstanceName: 'Sample Company', IsLastInstance: true, IsSingleSignOn: Boolean(shot.sso) }])
       if (shot.session && /\/session$/.test(url.pathname)) return send(shot.session, shot.status)
       let body = null
       try { body = request.postDataJSON() } catch { /* a form or file */ }

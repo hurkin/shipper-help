@@ -131,6 +131,7 @@ export const shots = [
   { name: 'booking-freight', path: '/processing/bookings/3000?tab=freight', size: { width: 1500 }, take: content(770) },
 
   // ---- Work, receiving and shipping
+  { name: 'work-order-warnings', path: '/workorders/6101', size: { width: 1400, height: 900 }, take: content(400) },
   { name: 'work-order-scheduler', path: '/processing/scheduler', size: { width: 1500, height: 1000 }, take: content(775) },
   { name: 'cargo-inventory-inbound', path: '/cargo/4000?tab=inventory', size: { width: 1400 }, take: content(775) },
   { name: 'cargo-scale-ticket', path: '/cargo/4000?tab=scale', size: { width: 1400, height: 900 }, take: content(745) },

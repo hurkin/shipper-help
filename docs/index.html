@@ -248,6 +248,36 @@
           }).join('');
         });
       },
+      // A link to a section (?id=hurkin-console): Docsify scrolls there once, then
+      // fonts and pictures above it load and move it. Scroll there again as the
+      // page changes size, for 5 seconds or until the reader does something.
+      function (hook, vm) {
+        var stop = function () {};
+        var acts = ['wheel', 'touchstart', 'mousedown', 'keydown'];
+        hook.doneEach(function () {
+          stop();
+          var id = (vm.route.query || {}).id;
+          var target = id && document.getElementById(id);
+          var page = document.querySelector('.markdown-section');
+          if (!target || !page || !window.ResizeObserver) return;
+          var began = Date.now(), timer;
+          // Not before Docsify's own scrolling, which takes half a second, is over.
+          var watch = new ResizeObserver(function () {
+            clearTimeout(timer);
+            timer = setTimeout(function () { target.scrollIntoView(); }, Math.max(50, 700 - (Date.now() - began)));
+          });
+          var end = function () {
+            watch.disconnect();
+            clearTimeout(timer);
+            clearTimeout(last);
+            acts.forEach(function (a) { window.removeEventListener(a, end); });
+          };
+          var last = setTimeout(end, 5000);
+          stop = end;
+          acts.forEach(function (a) { window.addEventListener(a, end, { passive: true }); });
+          watch.observe(page);
+        });
+      },
       // ShipperXL Desktop shows this site in WebView2 (window.chrome.webview),
       // where a link to the web app opens another WebView2 window, not the
       // user's browser. A page can't open the default browser, so there a link
