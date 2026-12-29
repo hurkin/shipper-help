@@ -36,12 +36,17 @@ Shipper builds the invoice from what has been fulfilled and saves it straight aw
   among them, so together they add up to the cargo's weight:
     - Each line gets its SKU's share of the units, counting the line's alternate SKUs.
       If a line's SKU has no inventory on the cargo, the weight is split by the
-      quantity fulfilled.
+      quantity fulfilled, converted to one unit. Weights and piece counts, such as
+      tons and bales, can't be converted, so those lines share equally.
     - Lines on other orders count too, so two orders that share a cargo each get
       their part.
     - A service item, such as freight, gets the whole weight and takes nothing from
-      the products.
-    - A return's weight is negative.
+      the products. So does a charge, such as documentation: a line that has no SKU
+      and isn't priced by weight, when it is priced per container or the cargo's
+      inventory shows the goods.
+    - A sales quote on the cargo takes nothing from the orders.
+    - A return's weight is negative, and in proportion: 2 bales returned against 20
+      loaded take away a tenth of the weight.
 - The description is the item's short description plus the line's customer SKU.
   With **Contents Descriptions**, a cargo line uses the cargo's contents description
   instead.
@@ -53,6 +58,11 @@ Shipper builds the invoice from what has been fulfilled and saves it straight aw
 ## Good to know
 
 - Nothing fulfilled means nothing to invoice. Shipper says so and creates nothing.
+- If Shipper says a container also carries goods of an order you don't have access to,
+  its weight can't be divided for you. Ask someone who can see every order on it to
+  create the invoice.
+- If Shipper says that what is fulfilled changed while the invoice was being created,
+  nothing was created. Try again.
 - The invoice date is today. Terms come from the order, then the customer, then the
   first terms set up.
 - A new invoice goes into your invoice starting queues.
